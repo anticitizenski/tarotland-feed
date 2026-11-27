@@ -14,6 +14,7 @@ const GH = process.argv.includes('--gh');
   for (const lang of ['TR', 'EN', 'RU']) {
     const key = 'IG_TOKEN_' + lang, old = get(key);
     if (!old) { console.log(key + ': нет, пропущен'); continue; }
+    if (/^EA/.test(old)) { console.log(key + ': токен Facebook (EAA), продлевать не нужно или нельзя этим способом, пропущен'); continue; }
     const u = 'https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=' + encodeURIComponent(old);
     const j = await fetch(u).then((r) => r.json()).catch((e) => ({ error: { message: e.message } }));
     if (!j.access_token) { console.log(key + ': не продлён: ' + ((j.error && j.error.message) || 'нет ответа')); bad++; continue; }

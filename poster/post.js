@@ -1,17 +1,19 @@
 'use strict';
 // Автопостер Tarotland: выкладывает в Instagram посты, у которых подошло время по poster/schedule.json.
-// Официальный способ Meta (Instagram API with Instagram Login, graph.instagram.com): одиночная картинка или карусель до 20 слайдов.
+// Официальный способ Meta: одиночная картинка или карусель до 20 слайдов. Токен Instagram (начинается с IG) идёт на graph.instagram.com,
+// токен Facebook / Unified login (начинается с EAA) на graph.facebook.com; запросы одинаковые.
 // Запускать по расписанию, например раз в 15 минут (GitHub Actions или Планировщик заданий Windows).
 //   node poster/post.js            выложить всё, у чего подошло время
 //   node poster/post.js --dry      показать, что выложилось бы, ничего не отправляя
 //   node poster/post.js --check    проверить доступы: какой аккаунт за каким языком, сколько постов осталось в суточном лимите
 // Доступы берутся из переменных окружения или из poster/.env (в git не попадает):
-//   IG_TOKEN_TR, IG_TOKEN_EN, IG_TOKEN_RU   долгоживущие токены аккаунтов (60 дней, продлевает refresh-tokens.js)
+//   IG_TOKEN_TR, IG_TOKEN_EN, IG_TOKEN_RU   токены аккаунтов (IG-токены живут 60 дней, их продлевает refresh-tokens.js)
+//   IG_ID_TR, IG_ID_EN, IG_ID_RU           номер аккаунта Instagram, если постер не найдёт его сам (нужен только для EAA-токенов)
 // Картинки Meta забирает по открытой ссылке: config.json, поле imageBase (адрес, где лежит папка posts/).
 // Выложенное записывается в poster/posted.json: язык -> пост -> время, ссылка. Повторно пост не выкладывается.
 const fs = require('fs'), path = require('path');
 const HERE = path.resolve(__dirname, '..');
-const API = 'https://graph.instagram.com/v27.0';
+const HOST = (tok) => (/^EA/.test(tok) ? 'https://graph.facebook.com/v27.0' : 'https://graph.instagram.com/v27.0');
 const CFG = JSON.parse(fs.readFileSync(path.join(__dirname, 'config.json'), 'utf8'));
 const DRY = process.argv.includes('--dry'), CHECK = process.argv.includes('--check');
 const POSTED = path.join(__dirname, 'posted.json');
@@ -25,7 +27,7 @@ const token = (lang) => process.env['IG_TOKEN_' + lang.toUpperCase()] || '';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function ig(method, url, params, tok) {
-  const u = new URL(url.startsWith('http') ? url : API + url);
+  const u = new URL(url.startsWith('http') ? url : HOST(tok) + url);
   let body;
   if (method === 'GET') { for (const [k, v] of Object.entries(params || {})) u.searchParams.set(k, v); u.searchParams.set('access_token', tok); }
   else body = new URLSearchParams(Object.assign({}, params, { access_token: tok }));
@@ -62,13 +64,24 @@ async function publish(item, me, tok) {
   return { media, link };
 }
 
+// какой аккаунт Instagram стоит за токеном
+async function account(lang, tok) {
+  const fixed = process.env['IG_ID_' + lang.toUpperCase()];
+  if (!/^EA/.test(tok)) { const me = await ig('GET', '/me', { fields: 'user_id,username' }, tok); return { id: fixed || me.user_id || me.id, name: me.username }; }
+  if (fixed) { const a = await ig('GET', '/' + fixed, { fields: 'username' }, tok); return { id: fixed, name: a.username }; }
+  const pages = (await ig('GET', '/me/accounts', { fields: 'instagram_business_account{id,username}' }, tok)).data || [];
+  const found = pages.map((p) => p.instagram_business_account).filter(Boolean);
+  if (found.length === 1) return { id: found[0].id, name: found[0].username };
+  throw new Error(found.length ? 'к токену привязано несколько аккаунтов (' + found.map((a) => '@' + a.username + ' ' + a.id).join(', ') + '): задай IG_ID_' + lang.toUpperCase() : 'не нашёл аккаунт Instagram: задай IG_ID_' + lang.toUpperCase());
+}
+
 (async () => {
   const posted = fs.existsSync(POSTED) ? JSON.parse(fs.readFileSync(POSTED, 'utf8')) : {};
   const langs = Object.keys(CFG.accounts), who = {};
   for (const lang of langs) {
     const tok = token(lang);
     if (!tok) { console.log(lang + ': нет токена IG_TOKEN_' + lang.toUpperCase() + ', язык пропущен'); continue; }
-    try { const me = await ig('GET', '/me', { fields: 'user_id,username' }, tok); who[lang] = { id: me.user_id || me.id, name: me.username, tok }; }
+    try { who[lang] = Object.assign({ tok }, await account(lang, tok)); }
     catch (e) { console.log(lang + ': токен не принят: ' + e.message); }
   }
   if (CHECK) {
