@@ -1,0 +1,38 @@
+{
+ "note": "Настройки автопостера Tarotland. Секретов здесь нет: доступы лежат в poster/.env (на компьютере) или в секретах GitHub. Время слотов местное для аккаунта.",
+ "imageBase": "https://raw.githubusercontent.com/anticitizenski/tarotland-feed/main",
+ "start": "",
+ "maxLateMinutes": 180,
+ "accounts": {
+  "tr": {
+   "tz": "Europe/Istanbul",
+   "slots": {
+    "m": "09:30",
+    "d": "14:00",
+    "e": "20:30"
+   }
+  },
+  "en": {
+   "tz": "America/New_York",
+   "slots": {
+    "m": "09:30",
+    "d": "14:00",
+    "e": "20:30"
+   }
+  },
+  "ru": {
+   "tz": "Europe/Moscow",
+   "slots": {
+    "m": "09:30",
+    "d": "14:00",
+    "e": "20:30"
+   }
+  }
+ },
+ "manual": {
+  "note": "Посты, которые Макс выкладывает руками для сравнения (27.11): их номера сюда, автопостер их пропускает.",
+  "tr": [],
+  "en": [],
+  "ru": []
+ }
+}

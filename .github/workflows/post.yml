@@ -1,0 +1,42 @@
+# Заготовка для GitHub Actions: положить в .github/workflows/post.yml открытого репозитория с постами.
+# Каждые 15 минут выкладывает посты, у которых подошло время, и сохраняет poster/posted.json в репозиторий.
+# Раз в неделю продлевает токены. Секреты репозитория: IG_TOKEN_TR, IG_TOKEN_EN, IG_TOKEN_RU
+# и SECRETS_PAT (личный токен GitHub с правом менять секреты этого репозитория, нужен только для продления).
+name: post
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+    - cron: '0 6 * * 1'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: { group: post, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Продлить токены (по понедельникам)
+        if: github.event.schedule == '0 6 * * 1'
+        env:
+          GH_TOKEN: ${{ secrets.SECRETS_PAT }}
+          IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
+          IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
+          IG_TOKEN_RU: ${{ secrets.IG_TOKEN_RU }}
+        run: node poster/refresh-tokens.js --gh
+      - name: Выложить посты
+        if: github.event.schedule != '0 6 * * 1'
+        env:
+          IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
+          IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
+          IG_TOKEN_RU: ${{ secrets.IG_TOKEN_RU }}
+        run: node poster/post.js
+      - name: Сохранить отметки о выложенном
+        if: always()
+        run: |
+          git config user.name "tarotland-poster"
+          git config user.email "actions@users.noreply.github.com"
+          git add poster/posted.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "posted" && git push)
