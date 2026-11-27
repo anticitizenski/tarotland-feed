@@ -3,6 +3,18 @@
  "imageBase": "https://raw.githubusercontent.com/anticitizenski/tarotland-feed/main",
  "start": "",
  "maxLateMinutes": 180,
+ "pattern": [
+  [
+   "m",
+   "d",
+   "e"
+  ],
+  [
+   "m",
+   "e"
+  ]
+ ],
+ "pattern_note": "Дни по кругу: три поста (утро, день, вечер), потом два (утро, вечер). Макс 27.11: «2-3 поста в день».",
  "accounts": {
   "tr": {
    "tz": "Europe/Istanbul",

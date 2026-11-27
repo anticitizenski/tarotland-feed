@@ -1,5 +1,6 @@
 'use strict';
-// Расписание постов Tarotland для автопостера: по аккаунту на язык (tr, en, ru), три слота в день (утро, день, вечер).
+// Расписание постов Tarotland для автопостера: по аккаунту на язык (tr, en, ru), до трёх слотов в день (утро, день, вечер);
+// сколько постов в какой день, задаёт pattern в config.json (Макс 27.11: «2-3 поста в день for now»).
 // Каждый пост ставится в свой слот по времени суток и по строке «когда выкладывать» (дни недели, числа месяца).
 //   node poster/make-schedule.js [--start 2026-12-01] [--days 120] [--langs tr,en,ru]
 // Итог: poster/schedule.json. Уже выложенные посты (poster/posted.json) не ставятся заново,
@@ -71,8 +72,10 @@ for (const lang of langs) {
   let placed = 0, lastDate = start;
   for (let d = 0; d < days && queue.length; d++) {
     const date = addDays(start, d);
+    // сколько постов в какой день: дни по кругу из config (pattern), например три поста, потом два
+    const pattern = acc.pattern || CFG.pattern || [['m', 'd', 'e']], todays = pattern[d % pattern.length];
     for (const slot of ['m', 'd', 'e']) {
-      if (!acc.slots[slot]) continue;
+      if (!acc.slots[slot] || !todays.includes(slot)) continue;
       const i = queue.findIndex((p) => fits(rules(p), date, slot));
       if (i < 0) continue;
       const p = queue.splice(i, 1)[0];

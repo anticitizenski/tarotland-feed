@@ -1,5 +1,5 @@
 {
- "made": "2026-11-27T17:42:23.091Z",
+ "made": "2026-11-27T17:42:57.306Z",
  "start": "2026-11-28",
  "note": "Собрано poster/make-schedule.js. Время в UTC; местное время аккаунта в поле local.",
  "items": [
@@ -147,32 +147,6 @@
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
   },
   {
-   "lang": "ru",
-   "id": "N06",
-   "kind": "native",
-   "when": "2026-11-29T11:00:00.000Z",
-   "local": "2026-11-29 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N06/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N06/caption-ru.txt",
-   "count": "«Завтра» считать от дня публикации."
-  },
-  {
-   "lang": "tr",
-   "id": "N06",
-   "kind": "native",
-   "when": "2026-11-29T11:00:00.000Z",
-   "local": "2026-11-29 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N06/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N06/caption-tr.txt",
-   "count": "«Завтра» считать от дня публикации."
-  },
-  {
    "lang": "en",
    "id": "005",
    "kind": "promo",
@@ -210,19 +184,6 @@
    ],
    "caption": "posts/N01/caption-tr.txt",
    "count": "Выкладывать вечером. «Сегодня» считать от дня публикации."
-  },
-  {
-   "lang": "en",
-   "id": "N06",
-   "kind": "native",
-   "when": "2026-11-29T19:00:00.000Z",
-   "local": "2026-11-29 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/N06/en-4x5-01.jpg"
-   ],
-   "caption": "posts/N06/caption-en.txt",
-   "count": "«Завтра» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -390,32 +351,6 @@
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
   },
   {
-   "lang": "ru",
-   "id": "N03",
-   "kind": "native",
-   "when": "2026-12-01T11:00:00.000Z",
-   "local": "2026-12-01 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N03/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N03/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "tr",
-   "id": "N03",
-   "kind": "native",
-   "when": "2026-12-01T11:00:00.000Z",
-   "local": "2026-12-01 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N03/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N03/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
    "lang": "en",
    "id": "013",
    "kind": "single",
@@ -453,19 +388,6 @@
    ],
    "caption": "posts/006/caption-tr.txt",
    "count": "Выкладывать в понедельник-среду: срок «до воскресенья»."
-  },
-  {
-   "lang": "en",
-   "id": "009",
-   "kind": "single",
-   "when": "2026-12-01T19:00:00.000Z",
-   "local": "2026-12-01 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/009/en-4x5-01.jpg"
-   ],
-   "caption": "posts/009/caption-en.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "en",
@@ -508,29 +430,29 @@
   },
   {
    "lang": "ru",
-   "id": "014",
-   "kind": "single",
+   "id": "N06",
+   "kind": "native",
    "when": "2026-12-02T11:00:00.000Z",
    "local": "2026-12-02 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/014/ru-4x5-01.jpg"
+    "posts/N06/ru-4x5-01.jpg"
    ],
-   "caption": "posts/014/caption-ru.txt",
-   "count": "«3 дня» считать от дня публикации."
+   "caption": "posts/N06/caption-ru.txt",
+   "count": "«Завтра» считать от дня публикации."
   },
   {
    "lang": "tr",
-   "id": "014",
-   "kind": "single",
+   "id": "N06",
+   "kind": "native",
    "when": "2026-12-02T11:00:00.000Z",
    "local": "2026-12-02 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/014/tr-4x5-01.jpg"
+    "posts/N06/tr-4x5-01.jpg"
    ],
-   "caption": "posts/014/caption-tr.txt",
-   "count": "«3 дня» считать от дня публикации."
+   "caption": "posts/N06/caption-tr.txt",
+   "count": "«Завтра» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -573,16 +495,16 @@
   },
   {
    "lang": "en",
-   "id": "014",
-   "kind": "single",
+   "id": "N06",
+   "kind": "native",
    "when": "2026-12-02T19:00:00.000Z",
    "local": "2026-12-02 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/014/en-4x5-01.jpg"
+    "posts/N06/en-4x5-01.jpg"
    ],
-   "caption": "posts/014/caption-en.txt",
-   "count": "«3 дня» считать от дня публикации."
+   "caption": "posts/N06/caption-en.txt",
+   "count": "«Завтра» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -622,32 +544,6 @@
    ],
    "caption": "posts/013/caption-tr.txt",
    "count": "«7 дней» считать от дня публикации."
-  },
-  {
-   "lang": "ru",
-   "id": "N09",
-   "kind": "native",
-   "when": "2026-12-03T11:00:00.000Z",
-   "local": "2026-12-03 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N09/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N09/caption-ru.txt",
-   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
-  },
-  {
-   "lang": "tr",
-   "id": "N09",
-   "kind": "native",
-   "when": "2026-12-03T11:00:00.000Z",
-   "local": "2026-12-03 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N09/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N09/caption-tr.txt",
-   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
   },
   {
    "lang": "en",
@@ -696,19 +592,6 @@
   },
   {
    "lang": "en",
-   "id": "N09",
-   "kind": "native",
-   "when": "2026-12-03T19:00:00.000Z",
-   "local": "2026-12-03 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/N09/en-4x5-01.jpg"
-   ],
-   "caption": "posts/N09/caption-en.txt",
-   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
-  },
-  {
-   "lang": "en",
    "id": "012",
    "kind": "carousel",
    "when": "2026-12-04T01:30:00.000Z",
@@ -751,29 +634,29 @@
   },
   {
    "lang": "ru",
-   "id": "019",
+   "id": "014",
    "kind": "single",
    "when": "2026-12-04T11:00:00.000Z",
    "local": "2026-12-04 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/019/ru-4x5-01.jpg"
+    "posts/014/ru-4x5-01.jpg"
    ],
-   "caption": "posts/019/caption-ru.txt",
-   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
+   "caption": "posts/014/caption-ru.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "tr",
-   "id": "019",
+   "id": "014",
    "kind": "single",
    "when": "2026-12-04T11:00:00.000Z",
    "local": "2026-12-04 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/019/tr-4x5-01.jpg"
+    "posts/014/tr-4x5-01.jpg"
    ],
-   "caption": "posts/019/caption-tr.txt",
-   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
+   "caption": "posts/014/caption-tr.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -816,16 +699,16 @@
   },
   {
    "lang": "en",
-   "id": "019",
+   "id": "014",
    "kind": "single",
    "when": "2026-12-04T19:00:00.000Z",
    "local": "2026-12-04 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/019/en-4x5-01.jpg"
+    "posts/014/en-4x5-01.jpg"
    ],
-   "caption": "posts/019/caption-en.txt",
-   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
+   "caption": "posts/014/caption-en.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -865,32 +748,6 @@
    ],
    "caption": "posts/020/caption-tr.txt",
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
-  },
-  {
-   "lang": "ru",
-   "id": "N16",
-   "kind": "native",
-   "when": "2026-12-05T11:00:00.000Z",
-   "local": "2026-12-05 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N16/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N16/caption-ru.txt",
-   "count": "Без срока."
-  },
-  {
-   "lang": "tr",
-   "id": "N16",
-   "kind": "native",
-   "when": "2026-12-05T11:00:00.000Z",
-   "local": "2026-12-05 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N16/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N16/caption-tr.txt",
-   "count": "Без срока."
   },
   {
    "lang": "en",
@@ -933,19 +790,6 @@
   },
   {
    "lang": "en",
-   "id": "N16",
-   "kind": "native",
-   "when": "2026-12-05T19:00:00.000Z",
-   "local": "2026-12-05 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/N16/en-4x5-01.jpg"
-   ],
-   "caption": "posts/N16/caption-en.txt",
-   "count": "Без срока."
-  },
-  {
-   "lang": "en",
    "id": "011",
    "kind": "single",
    "when": "2026-12-06T01:30:00.000Z",
@@ -985,29 +829,29 @@
   },
   {
    "lang": "ru",
-   "id": "033",
-   "kind": "single",
+   "id": "N09",
+   "kind": "native",
    "when": "2026-12-06T11:00:00.000Z",
    "local": "2026-12-06 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/033/ru-4x5-01.jpg"
+    "posts/N09/ru-4x5-01.jpg"
    ],
-   "caption": "posts/033/caption-ru.txt",
-   "count": "«3 дня» считать от дня публикации."
+   "caption": "posts/N09/caption-ru.txt",
+   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
   },
   {
    "lang": "tr",
-   "id": "033",
-   "kind": "single",
+   "id": "N09",
+   "kind": "native",
    "when": "2026-12-06T11:00:00.000Z",
    "local": "2026-12-06 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/033/tr-4x5-01.jpg"
+    "posts/N09/tr-4x5-01.jpg"
    ],
-   "caption": "posts/033/caption-tr.txt",
-   "count": "«3 дня» считать от дня публикации."
+   "caption": "posts/N09/caption-tr.txt",
+   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
   },
   {
    "lang": "en",
@@ -1050,16 +894,16 @@
   },
   {
    "lang": "en",
-   "id": "033",
-   "kind": "single",
+   "id": "N09",
+   "kind": "native",
    "when": "2026-12-06T19:00:00.000Z",
    "local": "2026-12-06 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/033/en-4x5-01.jpg"
+    "posts/N09/en-4x5-01.jpg"
    ],
-   "caption": "posts/033/caption-en.txt",
-   "count": "«3 дня» считать от дня публикации."
+   "caption": "posts/N09/caption-en.txt",
+   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
   },
   {
    "lang": "en",
@@ -1098,32 +942,6 @@
     "posts/017/tr-4x5-01.jpg"
    ],
    "caption": "posts/017/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "ru",
-   "id": "009",
-   "kind": "single",
-   "when": "2026-12-07T11:00:00.000Z",
-   "local": "2026-12-07 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/009/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/009/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "tr",
-   "id": "009",
-   "kind": "single",
-   "when": "2026-12-07T11:00:00.000Z",
-   "local": "2026-12-07 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/009/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/009/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -1173,19 +991,6 @@
   },
   {
    "lang": "en",
-   "id": "N08",
-   "kind": "native",
-   "when": "2026-12-07T19:00:00.000Z",
-   "local": "2026-12-07 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/N08/en-4x5-01.jpg"
-   ],
-   "caption": "posts/N08/caption-en.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "en",
    "id": "024",
    "kind": "carousel",
    "when": "2026-12-08T01:30:00.000Z",
@@ -1228,28 +1033,28 @@
   },
   {
    "lang": "ru",
-   "id": "N08",
+   "id": "N03",
    "kind": "native",
    "when": "2026-12-08T11:00:00.000Z",
    "local": "2026-12-08 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N08/ru-4x5-01.jpg"
+    "posts/N03/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N08/caption-ru.txt",
+   "caption": "posts/N03/caption-ru.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "N08",
+   "id": "N03",
    "kind": "native",
    "when": "2026-12-08T11:00:00.000Z",
    "local": "2026-12-08 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N08/tr-4x5-01.jpg"
+    "posts/N03/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N08/caption-tr.txt",
+   "caption": "posts/N03/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -1293,15 +1098,15 @@
   },
   {
    "lang": "en",
-   "id": "016",
+   "id": "009",
    "kind": "single",
    "when": "2026-12-08T19:00:00.000Z",
    "local": "2026-12-08 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/016/en-4x5-01.jpg"
+    "posts/009/en-4x5-01.jpg"
    ],
-   "caption": "posts/016/caption-en.txt",
+   "caption": "posts/009/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -1344,32 +1149,6 @@
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
   },
   {
-   "lang": "ru",
-   "id": "021",
-   "kind": "single",
-   "when": "2026-12-09T11:00:00.000Z",
-   "local": "2026-12-09 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/021/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/021/caption-ru.txt",
-   "count": "Выкладывать в понедельник-среду: срок «до воскресенья»."
-  },
-  {
-   "lang": "tr",
-   "id": "021",
-   "kind": "single",
-   "when": "2026-12-09T11:00:00.000Z",
-   "local": "2026-12-09 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/021/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/021/caption-tr.txt",
-   "count": "Выкладывать в понедельник-среду: срок «до воскресенья»."
-  },
-  {
    "lang": "en",
    "id": "027",
    "kind": "single",
@@ -1407,19 +1186,6 @@
    ],
    "caption": "posts/018/caption-tr.txt",
    "count": "«3 дня» считать от дня публикации."
-  },
-  {
-   "lang": "en",
-   "id": "021",
-   "kind": "single",
-   "when": "2026-12-09T19:00:00.000Z",
-   "local": "2026-12-09 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/021/en-4x5-01.jpg"
-   ],
-   "caption": "posts/021/caption-en.txt",
-   "count": "Выкладывать в понедельник-среду: срок «до воскресенья»."
   },
   {
    "lang": "en",
@@ -1462,29 +1228,29 @@
   },
   {
    "lang": "ru",
-   "id": "N14",
-   "kind": "native",
+   "id": "019",
+   "kind": "single",
    "when": "2026-12-10T11:00:00.000Z",
    "local": "2026-12-10 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N14/ru-4x5-01.jpg"
+    "posts/019/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N14/caption-ru.txt",
-   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
+   "caption": "posts/019/caption-ru.txt",
+   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
   },
   {
    "lang": "tr",
-   "id": "N14",
-   "kind": "native",
+   "id": "019",
+   "kind": "single",
    "when": "2026-12-10T11:00:00.000Z",
    "local": "2026-12-10 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N14/tr-4x5-01.jpg"
+    "posts/019/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N14/caption-tr.txt",
-   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
+   "caption": "posts/019/caption-tr.txt",
+   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
   },
   {
    "lang": "en",
@@ -1527,16 +1293,16 @@
   },
   {
    "lang": "en",
-   "id": "N14",
-   "kind": "native",
+   "id": "019",
+   "kind": "single",
    "when": "2026-12-10T19:00:00.000Z",
    "local": "2026-12-10 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/N14/en-4x5-01.jpg"
+    "posts/019/en-4x5-01.jpg"
    ],
-   "caption": "posts/N14/caption-en.txt",
-   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
+   "caption": "posts/019/caption-en.txt",
+   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
   },
   {
    "lang": "en",
@@ -1581,32 +1347,6 @@
    "count": "«Завтра» считать от дня публикации."
   },
   {
-   "lang": "ru",
-   "id": "N21",
-   "kind": "native",
-   "when": "2026-12-11T11:00:00.000Z",
-   "local": "2026-12-11 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N21/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N21/caption-ru.txt",
-   "count": "«7 дней» считать от дня публикации."
-  },
-  {
-   "lang": "tr",
-   "id": "N21",
-   "kind": "native",
-   "when": "2026-12-11T11:00:00.000Z",
-   "local": "2026-12-11 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N21/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N21/caption-tr.txt",
-   "count": "«7 дней» считать от дня публикации."
-  },
-  {
    "lang": "en",
    "id": "N18",
    "kind": "native",
@@ -1644,19 +1384,6 @@
    ],
    "caption": "posts/023/caption-tr.txt",
    "count": "Выкладывать вечером. «Сегодня или завтра» считать от дня публикации."
-  },
-  {
-   "lang": "en",
-   "id": "N21",
-   "kind": "native",
-   "when": "2026-12-11T19:00:00.000Z",
-   "local": "2026-12-11 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/N21/en-4x5-01.jpg"
-   ],
-   "caption": "posts/N21/caption-en.txt",
-   "count": "«7 дней» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -1699,35 +1426,29 @@
   },
   {
    "lang": "ru",
-   "id": "072",
-   "kind": "carousel",
+   "id": "N16",
+   "kind": "native",
    "when": "2026-12-12T11:00:00.000Z",
    "local": "2026-12-12 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/072/ru-4x5-01.jpg",
-    "posts/072/ru-4x5-02.jpg",
-    "posts/072/ru-4x5-03.jpg",
-    "posts/072/ru-4x5-04.jpg"
+    "posts/N16/ru-4x5-01.jpg"
    ],
-   "caption": "posts/072/caption-ru.txt",
-   "count": "В ответах «сегодня» и «3 дня»: считать от дня публикации."
+   "caption": "posts/N16/caption-ru.txt",
+   "count": "Без срока."
   },
   {
    "lang": "tr",
-   "id": "072",
-   "kind": "carousel",
+   "id": "N16",
+   "kind": "native",
    "when": "2026-12-12T11:00:00.000Z",
    "local": "2026-12-12 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/072/tr-4x5-01.jpg",
-    "posts/072/tr-4x5-02.jpg",
-    "posts/072/tr-4x5-03.jpg",
-    "posts/072/tr-4x5-04.jpg"
+    "posts/N16/tr-4x5-01.jpg"
    ],
-   "caption": "posts/072/caption-tr.txt",
-   "count": "В ответах «сегодня» и «3 дня»: считать от дня публикации."
+   "caption": "posts/N16/caption-tr.txt",
+   "count": "Без срока."
   },
   {
    "lang": "en",
@@ -1776,19 +1497,16 @@
   },
   {
    "lang": "en",
-   "id": "072",
-   "kind": "carousel",
+   "id": "N16",
+   "kind": "native",
    "when": "2026-12-12T19:00:00.000Z",
    "local": "2026-12-12 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/072/en-4x5-01.jpg",
-    "posts/072/en-4x5-02.jpg",
-    "posts/072/en-4x5-03.jpg",
-    "posts/072/en-4x5-04.jpg"
+    "posts/N16/en-4x5-01.jpg"
    ],
-   "caption": "posts/072/caption-en.txt",
-   "count": "В ответах «сегодня» и «3 дня»: считать от дня публикации."
+   "caption": "posts/N16/caption-en.txt",
+   "count": "Без срока."
   },
   {
    "lang": "en",
@@ -1833,32 +1551,6 @@
    "count": "Выкладывать вечером накануне или рано утром: «завтра утром»."
   },
   {
-   "lang": "ru",
-   "id": "N23",
-   "kind": "native",
-   "when": "2026-12-13T11:00:00.000Z",
-   "local": "2026-12-13 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N23/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N23/caption-ru.txt",
-   "count": "«3 дня» считать от дня публикации."
-  },
-  {
-   "lang": "tr",
-   "id": "N23",
-   "kind": "native",
-   "when": "2026-12-13T11:00:00.000Z",
-   "local": "2026-12-13 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N23/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N23/caption-tr.txt",
-   "count": "«3 дня» считать от дня публикации."
-  },
-  {
    "lang": "en",
    "id": "036",
    "kind": "single",
@@ -1896,19 +1588,6 @@
    ],
    "caption": "posts/029/caption-tr.txt",
    "count": "Выкладывать вечером. Без срока."
-  },
-  {
-   "lang": "en",
-   "id": "N23",
-   "kind": "native",
-   "when": "2026-12-13T19:00:00.000Z",
-   "local": "2026-12-13 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/N23/en-4x5-01.jpg"
-   ],
-   "caption": "posts/N23/caption-en.txt",
-   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -1957,28 +1636,28 @@
   },
   {
    "lang": "ru",
-   "id": "016",
+   "id": "009",
    "kind": "single",
    "when": "2026-12-14T11:00:00.000Z",
    "local": "2026-12-14 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/016/ru-4x5-01.jpg"
+    "posts/009/ru-4x5-01.jpg"
    ],
-   "caption": "posts/016/caption-ru.txt",
+   "caption": "posts/009/caption-ru.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "016",
+   "id": "009",
    "kind": "single",
    "when": "2026-12-14T11:00:00.000Z",
    "local": "2026-12-14 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/016/tr-4x5-01.jpg"
+    "posts/009/tr-4x5-01.jpg"
    ],
-   "caption": "posts/016/caption-tr.txt",
+   "caption": "posts/009/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -2025,19 +1704,16 @@
   },
   {
    "lang": "en",
-   "id": "032",
-   "kind": "carousel",
+   "id": "N08",
+   "kind": "native",
    "when": "2026-12-14T19:00:00.000Z",
    "local": "2026-12-14 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/032/en-4x5-01.jpg",
-    "posts/032/en-4x5-02.jpg",
-    "posts/032/en-4x5-03.jpg",
-    "posts/032/en-4x5-04.jpg"
+    "posts/N08/en-4x5-01.jpg"
    ],
-   "caption": "posts/032/caption-en.txt",
-   "count": "«На этой неделе», «в этом месяце»: выкладывать в начале недели и не в конце месяца."
+   "caption": "posts/N08/caption-en.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "en",
@@ -2077,38 +1753,6 @@
    ],
    "caption": "posts/031/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "ru",
-   "id": "032",
-   "kind": "carousel",
-   "when": "2026-12-15T11:00:00.000Z",
-   "local": "2026-12-15 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/032/ru-4x5-01.jpg",
-    "posts/032/ru-4x5-02.jpg",
-    "posts/032/ru-4x5-03.jpg",
-    "posts/032/ru-4x5-04.jpg"
-   ],
-   "caption": "posts/032/caption-ru.txt",
-   "count": "«На этой неделе», «в этом месяце»: выкладывать в начале недели и не в конце месяца."
-  },
-  {
-   "lang": "tr",
-   "id": "032",
-   "kind": "carousel",
-   "when": "2026-12-15T11:00:00.000Z",
-   "local": "2026-12-15 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/032/tr-4x5-01.jpg",
-    "posts/032/tr-4x5-02.jpg",
-    "posts/032/tr-4x5-03.jpg",
-    "posts/032/tr-4x5-04.jpg"
-   ],
-   "caption": "posts/032/caption-tr.txt",
-   "count": "«На этой неделе», «в этом месяце»: выкладывать в начале недели и не в конце месяца."
   },
   {
    "lang": "en",
@@ -2157,19 +1801,6 @@
   },
   {
    "lang": "en",
-   "id": "N13",
-   "kind": "native",
-   "when": "2026-12-15T19:00:00.000Z",
-   "local": "2026-12-15 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/N13/en-4x5-01.jpg"
-   ],
-   "caption": "posts/N13/caption-en.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "en",
    "id": "041",
    "kind": "single",
    "when": "2026-12-16T01:30:00.000Z",
@@ -2209,29 +1840,29 @@
   },
   {
    "lang": "ru",
-   "id": "028",
+   "id": "021",
    "kind": "single",
    "when": "2026-12-16T11:00:00.000Z",
    "local": "2026-12-16 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/028/ru-4x5-01.jpg"
+    "posts/021/ru-4x5-01.jpg"
    ],
-   "caption": "posts/028/caption-ru.txt",
-   "count": "Выкладывать в понедельник-среду: срок «к вечеру пятницы»."
+   "caption": "posts/021/caption-ru.txt",
+   "count": "Выкладывать в понедельник-среду: срок «до воскресенья»."
   },
   {
    "lang": "tr",
-   "id": "028",
+   "id": "021",
    "kind": "single",
    "when": "2026-12-16T11:00:00.000Z",
    "local": "2026-12-16 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/028/tr-4x5-01.jpg"
+    "posts/021/tr-4x5-01.jpg"
    ],
-   "caption": "posts/028/caption-tr.txt",
-   "count": "Выкладывать в понедельник-среду: срок «к вечеру пятницы»."
+   "caption": "posts/021/caption-tr.txt",
+   "count": "Выкладывать в понедельник-среду: срок «до воскресенья»."
   },
   {
    "lang": "en",
@@ -2274,16 +1905,16 @@
   },
   {
    "lang": "en",
-   "id": "028",
+   "id": "021",
    "kind": "single",
    "when": "2026-12-16T19:00:00.000Z",
    "local": "2026-12-16 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/028/en-4x5-01.jpg"
+    "posts/021/en-4x5-01.jpg"
    ],
-   "caption": "posts/028/caption-en.txt",
-   "count": "Выкладывать в понедельник-среду: срок «к вечеру пятницы»."
+   "caption": "posts/021/caption-en.txt",
+   "count": "Выкладывать в понедельник-среду: срок «до воскресенья»."
   },
   {
    "lang": "en",
@@ -2323,32 +1954,6 @@
    ],
    "caption": "posts/036/caption-tr.txt",
    "count": "«7 дней» считать от дня публикации."
-  },
-  {
-   "lang": "ru",
-   "id": "044",
-   "kind": "single",
-   "when": "2026-12-17T11:00:00.000Z",
-   "local": "2026-12-17 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/044/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/044/caption-ru.txt",
-   "count": "«2 недели» считать от дня публикации."
-  },
-  {
-   "lang": "tr",
-   "id": "044",
-   "kind": "single",
-   "when": "2026-12-17T11:00:00.000Z",
-   "local": "2026-12-17 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/044/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/044/caption-tr.txt",
-   "count": "«2 недели» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -2391,19 +1996,6 @@
   },
   {
    "lang": "en",
-   "id": "044",
-   "kind": "single",
-   "when": "2026-12-17T19:00:00.000Z",
-   "local": "2026-12-17 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/044/en-4x5-01.jpg"
-   ],
-   "caption": "posts/044/caption-en.txt",
-   "count": "«2 недели» считать от дня публикации."
-  },
-  {
-   "lang": "en",
    "id": "N31",
    "kind": "native",
    "when": "2026-12-18T01:30:00.000Z",
@@ -2443,29 +2035,29 @@
   },
   {
    "lang": "ru",
-   "id": "N27",
-   "kind": "native",
+   "id": "033",
+   "kind": "single",
    "when": "2026-12-18T11:00:00.000Z",
    "local": "2026-12-18 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N27/ru-4x5-01.jpg"
+    "posts/033/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N27/caption-ru.txt",
-   "count": "Без срока."
+   "caption": "posts/033/caption-ru.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "tr",
-   "id": "N27",
-   "kind": "native",
+   "id": "033",
+   "kind": "single",
    "when": "2026-12-18T11:00:00.000Z",
    "local": "2026-12-18 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N27/tr-4x5-01.jpg"
+    "posts/033/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N27/caption-tr.txt",
-   "count": "Без срока."
+   "caption": "posts/033/caption-tr.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -2508,16 +2100,16 @@
   },
   {
    "lang": "en",
-   "id": "N27",
-   "kind": "native",
+   "id": "033",
+   "kind": "single",
    "when": "2026-12-18T19:00:00.000Z",
    "local": "2026-12-18 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/N27/en-4x5-01.jpg"
+    "posts/033/en-4x5-01.jpg"
    ],
-   "caption": "posts/N27/caption-en.txt",
-   "count": "Без срока."
+   "caption": "posts/033/caption-en.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -2557,32 +2149,6 @@
    ],
    "caption": "posts/040/caption-tr.txt",
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
-  },
-  {
-   "lang": "ru",
-   "id": "046",
-   "kind": "single",
-   "when": "2026-12-19T11:00:00.000Z",
-   "local": "2026-12-19 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/046/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/046/caption-ru.txt",
-   "count": "«3 дня» считать от дня публикации."
-  },
-  {
-   "lang": "tr",
-   "id": "046",
-   "kind": "single",
-   "when": "2026-12-19T11:00:00.000Z",
-   "local": "2026-12-19 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/046/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/046/caption-tr.txt",
-   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -2628,19 +2194,6 @@
   },
   {
    "lang": "en",
-   "id": "046",
-   "kind": "single",
-   "when": "2026-12-19T19:00:00.000Z",
-   "local": "2026-12-19 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/046/en-4x5-01.jpg"
-   ],
-   "caption": "posts/046/caption-en.txt",
-   "count": "«3 дня» считать от дня публикации."
-  },
-  {
-   "lang": "en",
    "id": "N34",
    "kind": "native",
    "when": "2026-12-20T01:30:00.000Z",
@@ -2680,33 +2233,29 @@
   },
   {
    "lang": "ru",
-   "id": "C02",
-   "kind": "carousel",
+   "id": "N21",
+   "kind": "native",
    "when": "2026-12-20T11:00:00.000Z",
    "local": "2026-12-20 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/C02/ru-4x5-01.jpg",
-    "posts/C02/ru-4x5-02.jpg",
-    "posts/C02/ru-4x5-03.jpg"
+    "posts/N21/ru-4x5-01.jpg"
    ],
-   "caption": "posts/C02/caption-ru.txt",
-   "count": "«3 дня» и «7 дней» считать от дня публикации."
+   "caption": "posts/N21/caption-ru.txt",
+   "count": "«7 дней» считать от дня публикации."
   },
   {
    "lang": "tr",
-   "id": "C02",
-   "kind": "carousel",
+   "id": "N21",
+   "kind": "native",
    "when": "2026-12-20T11:00:00.000Z",
    "local": "2026-12-20 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/C02/tr-4x5-01.jpg",
-    "posts/C02/tr-4x5-02.jpg",
-    "posts/C02/tr-4x5-03.jpg"
+    "posts/N21/tr-4x5-01.jpg"
    ],
-   "caption": "posts/C02/caption-tr.txt",
-   "count": "«3 дня» и «7 дней» считать от дня публикации."
+   "caption": "posts/N21/caption-tr.txt",
+   "count": "«7 дней» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -2749,18 +2298,16 @@
   },
   {
    "lang": "en",
-   "id": "C02",
-   "kind": "carousel",
+   "id": "N21",
+   "kind": "native",
    "when": "2026-12-20T19:00:00.000Z",
    "local": "2026-12-20 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/C02/en-4x5-01.jpg",
-    "posts/C02/en-4x5-02.jpg",
-    "posts/C02/en-4x5-03.jpg"
+    "posts/N21/en-4x5-01.jpg"
    ],
-   "caption": "posts/C02/caption-en.txt",
-   "count": "«3 дня» и «7 дней» считать от дня публикации."
+   "caption": "posts/N21/caption-en.txt",
+   "count": "«7 дней» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -2799,32 +2346,6 @@
     "posts/N24/tr-4x5-01.jpg"
    ],
    "caption": "posts/N24/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "ru",
-   "id": "N13",
-   "kind": "native",
-   "when": "2026-12-21T11:00:00.000Z",
-   "local": "2026-12-21 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N13/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N13/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "tr",
-   "id": "N13",
-   "kind": "native",
-   "when": "2026-12-21T11:00:00.000Z",
-   "local": "2026-12-21 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N13/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N13/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -2868,19 +2389,6 @@
   },
   {
    "lang": "en",
-   "id": "026",
-   "kind": "single",
-   "when": "2026-12-21T19:00:00.000Z",
-   "local": "2026-12-21 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/026/en-4x5-01.jpg"
-   ],
-   "caption": "posts/026/caption-en.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "en",
    "id": "051",
    "kind": "single",
    "when": "2026-12-22T01:30:00.000Z",
@@ -2920,28 +2428,28 @@
   },
   {
    "lang": "ru",
-   "id": "026",
-   "kind": "single",
+   "id": "N08",
+   "kind": "native",
    "when": "2026-12-22T11:00:00.000Z",
    "local": "2026-12-22 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/026/ru-4x5-01.jpg"
+    "posts/N08/ru-4x5-01.jpg"
    ],
-   "caption": "posts/026/caption-ru.txt",
+   "caption": "posts/N08/caption-ru.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "026",
-   "kind": "single",
+   "id": "N08",
+   "kind": "native",
    "when": "2026-12-22T11:00:00.000Z",
    "local": "2026-12-22 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/026/tr-4x5-01.jpg"
+    "posts/N08/tr-4x5-01.jpg"
    ],
-   "caption": "posts/026/caption-tr.txt",
+   "caption": "posts/N08/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -2985,15 +2493,15 @@
   },
   {
    "lang": "en",
-   "id": "N19",
-   "kind": "native",
+   "id": "016",
+   "kind": "single",
    "when": "2026-12-22T19:00:00.000Z",
    "local": "2026-12-22 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/N19/en-4x5-01.jpg"
+    "posts/016/en-4x5-01.jpg"
    ],
-   "caption": "posts/N19/caption-en.txt",
+   "caption": "posts/016/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -3039,32 +2547,6 @@
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
   },
   {
-   "lang": "ru",
-   "id": "034",
-   "kind": "single",
-   "when": "2026-12-23T11:00:00.000Z",
-   "local": "2026-12-23 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/034/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/034/caption-ru.txt",
-   "count": "Выкладывать в понедельник-среду: срок «до выходных»."
-  },
-  {
-   "lang": "tr",
-   "id": "034",
-   "kind": "single",
-   "when": "2026-12-23T11:00:00.000Z",
-   "local": "2026-12-23 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/034/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/034/caption-tr.txt",
-   "count": "Выкладывать в понедельник-среду: срок «до выходных»."
-  },
-  {
    "lang": "en",
    "id": "N29",
    "kind": "native",
@@ -3102,19 +2584,6 @@
    ],
    "caption": "posts/054/caption-tr.txt",
    "count": "Выкладывать вечером накануне или рано утром: «завтра утром»."
-  },
-  {
-   "lang": "en",
-   "id": "034",
-   "kind": "single",
-   "when": "2026-12-23T19:00:00.000Z",
-   "local": "2026-12-23 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/034/en-4x5-01.jpg"
-   ],
-   "caption": "posts/034/caption-en.txt",
-   "count": "Выкладывать в понедельник-среду: срок «до выходных»."
   },
   {
    "lang": "en",
@@ -3157,29 +2626,29 @@
   },
   {
    "lang": "ru",
-   "id": "N36",
+   "id": "N14",
    "kind": "native",
    "when": "2026-12-24T11:00:00.000Z",
    "local": "2026-12-24 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N36/ru-4x5-01.jpg"
+    "posts/N14/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N36/caption-ru.txt",
-   "count": "Выкладывать в понедельник-четверг: срок «до выходных»."
+   "caption": "posts/N14/caption-ru.txt",
+   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
   },
   {
    "lang": "tr",
-   "id": "N36",
+   "id": "N14",
    "kind": "native",
    "when": "2026-12-24T11:00:00.000Z",
    "local": "2026-12-24 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N36/tr-4x5-01.jpg"
+    "posts/N14/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N36/caption-tr.txt",
-   "count": "Выкладывать в понедельник-четверг: срок «до выходных»."
+   "caption": "posts/N14/caption-tr.txt",
+   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
   },
   {
    "lang": "en",
@@ -3222,16 +2691,16 @@
   },
   {
    "lang": "en",
-   "id": "N36",
+   "id": "N14",
    "kind": "native",
    "when": "2026-12-24T19:00:00.000Z",
    "local": "2026-12-24 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/N36/en-4x5-01.jpg"
+    "posts/N14/en-4x5-01.jpg"
    ],
-   "caption": "posts/N36/caption-en.txt",
-   "count": "Выкладывать в понедельник-четверг: срок «до выходных»."
+   "caption": "posts/N14/caption-en.txt",
+   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
   },
   {
    "lang": "en",
@@ -3273,38 +2742,6 @@
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
   },
   {
-   "lang": "ru",
-   "id": "C04",
-   "kind": "carousel",
-   "when": "2026-12-25T11:00:00.000Z",
-   "local": "2026-12-25 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/C04/ru-4x5-01.jpg",
-    "posts/C04/ru-4x5-02.jpg",
-    "posts/C04/ru-4x5-03.jpg",
-    "posts/C04/ru-4x5-04.jpg"
-   ],
-   "caption": "posts/C04/caption-ru.txt",
-   "count": "«На этой неделе» и «в понедельник»: выкладывать в пятницу-воскресенье."
-  },
-  {
-   "lang": "tr",
-   "id": "C04",
-   "kind": "carousel",
-   "when": "2026-12-25T11:00:00.000Z",
-   "local": "2026-12-25 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/C04/tr-4x5-01.jpg",
-    "posts/C04/tr-4x5-02.jpg",
-    "posts/C04/tr-4x5-03.jpg",
-    "posts/C04/tr-4x5-04.jpg"
-   ],
-   "caption": "posts/C04/caption-tr.txt",
-   "count": "«На этой неделе» и «в понедельник»: выкладывать в пятницу-воскресенье."
-  },
-  {
    "lang": "en",
    "id": "055",
    "kind": "promo",
@@ -3342,22 +2779,6 @@
    ],
    "caption": "posts/061/caption-tr.txt",
    "count": "«3 дня» считать от дня публикации."
-  },
-  {
-   "lang": "en",
-   "id": "C04",
-   "kind": "carousel",
-   "when": "2026-12-25T19:00:00.000Z",
-   "local": "2026-12-25 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/C04/en-4x5-01.jpg",
-    "posts/C04/en-4x5-02.jpg",
-    "posts/C04/en-4x5-03.jpg",
-    "posts/C04/en-4x5-04.jpg"
-   ],
-   "caption": "posts/C04/caption-en.txt",
-   "count": "«На этой неделе» и «в понедельник»: выкладывать в пятницу-воскресенье."
   },
   {
    "lang": "en",
@@ -3406,29 +2827,35 @@
   },
   {
    "lang": "ru",
-   "id": "068",
-   "kind": "single",
+   "id": "072",
+   "kind": "carousel",
    "when": "2026-12-26T11:00:00.000Z",
    "local": "2026-12-26 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/068/ru-4x5-01.jpg"
+    "posts/072/ru-4x5-01.jpg",
+    "posts/072/ru-4x5-02.jpg",
+    "posts/072/ru-4x5-03.jpg",
+    "posts/072/ru-4x5-04.jpg"
    ],
-   "caption": "posts/068/caption-ru.txt",
-   "count": "«7 дней» считать от дня публикации."
+   "caption": "posts/072/caption-ru.txt",
+   "count": "В ответах «сегодня» и «3 дня»: считать от дня публикации."
   },
   {
    "lang": "tr",
-   "id": "068",
-   "kind": "single",
+   "id": "072",
+   "kind": "carousel",
    "when": "2026-12-26T11:00:00.000Z",
    "local": "2026-12-26 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/068/tr-4x5-01.jpg"
+    "posts/072/tr-4x5-01.jpg",
+    "posts/072/tr-4x5-02.jpg",
+    "posts/072/tr-4x5-03.jpg",
+    "posts/072/tr-4x5-04.jpg"
    ],
-   "caption": "posts/068/caption-tr.txt",
-   "count": "«7 дней» считать от дня публикации."
+   "caption": "posts/072/caption-tr.txt",
+   "count": "В ответах «сегодня» и «3 дня»: считать от дня публикации."
   },
   {
    "lang": "en",
@@ -3471,16 +2898,19 @@
   },
   {
    "lang": "en",
-   "id": "068",
-   "kind": "single",
+   "id": "072",
+   "kind": "carousel",
    "when": "2026-12-26T19:00:00.000Z",
    "local": "2026-12-26 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/068/en-4x5-01.jpg"
+    "posts/072/en-4x5-01.jpg",
+    "posts/072/en-4x5-02.jpg",
+    "posts/072/en-4x5-03.jpg",
+    "posts/072/en-4x5-04.jpg"
    ],
-   "caption": "posts/068/caption-en.txt",
-   "count": "«7 дней» считать от дня публикации."
+   "caption": "posts/072/caption-en.txt",
+   "count": "В ответах «сегодня» и «3 дня»: считать от дня публикации."
   },
   {
    "lang": "en",
@@ -3520,32 +2950,6 @@
    ],
    "caption": "posts/060/caption-tr.txt",
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
-  },
-  {
-   "lang": "ru",
-   "id": "N45",
-   "kind": "native",
-   "when": "2026-12-27T11:00:00.000Z",
-   "local": "2026-12-27 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N45/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N45/caption-ru.txt",
-   "count": "Выкладывать в пятницу-воскресенье: в тексте «в понедельник»."
-  },
-  {
-   "lang": "tr",
-   "id": "N45",
-   "kind": "native",
-   "when": "2026-12-27T11:00:00.000Z",
-   "local": "2026-12-27 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N45/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N45/caption-tr.txt",
-   "count": "Выкладывать в пятницу-воскресенье: в тексте «в понедельник»."
   },
   {
    "lang": "en",
@@ -3588,19 +2992,6 @@
   },
   {
    "lang": "en",
-   "id": "N54",
-   "kind": "native",
-   "when": "2026-12-27T19:00:00.000Z",
-   "local": "2026-12-27 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/N54/en-4x5-01.jpg"
-   ],
-   "caption": "posts/N54/caption-en.txt",
-   "count": "«Завтра» считать от дня публикации."
-  },
-  {
-   "lang": "en",
    "id": "076",
    "kind": "single",
    "when": "2026-12-28T01:30:00.000Z",
@@ -3640,28 +3031,28 @@
   },
   {
    "lang": "ru",
-   "id": "N19",
-   "kind": "native",
+   "id": "016",
+   "kind": "single",
    "when": "2026-12-28T11:00:00.000Z",
    "local": "2026-12-28 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N19/ru-4x5-01.jpg"
+    "posts/016/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N19/caption-ru.txt",
+   "caption": "posts/016/caption-ru.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "N19",
-   "kind": "native",
+   "id": "016",
+   "kind": "single",
    "when": "2026-12-28T11:00:00.000Z",
    "local": "2026-12-28 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N19/tr-4x5-01.jpg"
+    "posts/016/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N19/caption-tr.txt",
+   "caption": "posts/016/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -3711,15 +3102,15 @@
   },
   {
    "lang": "en",
-   "id": "038",
-   "kind": "single",
+   "id": "N13",
+   "kind": "native",
    "when": "2026-12-28T19:00:00.000Z",
    "local": "2026-12-28 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/038/en-4x5-01.jpg"
+    "posts/N13/en-4x5-01.jpg"
    ],
-   "caption": "posts/038/caption-en.txt",
+   "caption": "posts/N13/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -3762,32 +3153,6 @@
    "count": "Выкладывать в понедельник-среду: срок «до пятницы»."
   },
   {
-   "lang": "ru",
-   "id": "038",
-   "kind": "single",
-   "when": "2026-12-29T11:00:00.000Z",
-   "local": "2026-12-29 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/038/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/038/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "tr",
-   "id": "038",
-   "kind": "single",
-   "when": "2026-12-29T11:00:00.000Z",
-   "local": "2026-12-29 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/038/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/038/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
    "lang": "en",
    "id": "N32",
    "kind": "native",
@@ -3825,19 +3190,6 @@
    ],
    "caption": "posts/067/caption-tr.txt",
    "count": "Выкладывать вечером. «Сегодня или завтра» считать от дня публикации."
-  },
-  {
-   "lang": "en",
-   "id": "043",
-   "kind": "single",
-   "when": "2026-12-29T19:00:00.000Z",
-   "local": "2026-12-29 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/043/en-4x5-01.jpg"
-   ],
-   "caption": "posts/043/caption-en.txt",
-   "count": "Выкладывать в понедельник-среду: срок «до конца недели»."
   },
   {
    "lang": "en",
@@ -3883,29 +3235,29 @@
   },
   {
    "lang": "ru",
-   "id": "043",
+   "id": "028",
    "kind": "single",
    "when": "2026-12-30T11:00:00.000Z",
    "local": "2026-12-30 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/043/ru-4x5-01.jpg"
+    "posts/028/ru-4x5-01.jpg"
    ],
-   "caption": "posts/043/caption-ru.txt",
-   "count": "Выкладывать в понедельник-среду: срок «до конца недели»."
+   "caption": "posts/028/caption-ru.txt",
+   "count": "Выкладывать в понедельник-среду: срок «к вечеру пятницы»."
   },
   {
    "lang": "tr",
-   "id": "043",
+   "id": "028",
    "kind": "single",
    "when": "2026-12-30T11:00:00.000Z",
    "local": "2026-12-30 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/043/tr-4x5-01.jpg"
+    "posts/028/tr-4x5-01.jpg"
    ],
-   "caption": "posts/043/caption-tr.txt",
-   "count": "Выкладывать в понедельник-среду: срок «до конца недели»."
+   "caption": "posts/028/caption-tr.txt",
+   "count": "Выкладывать в понедельник-среду: срок «к вечеру пятницы»."
   },
   {
    "lang": "en",
@@ -3948,16 +3300,16 @@
   },
   {
    "lang": "en",
-   "id": "N33",
-   "kind": "native",
+   "id": "028",
+   "kind": "single",
    "when": "2026-12-30T19:00:00.000Z",
    "local": "2026-12-30 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/N33/en-4x5-01.jpg"
+    "posts/028/en-4x5-01.jpg"
    ],
-   "caption": "posts/N33/caption-en.txt",
-   "count": "Выкладывать в понедельник-среду: в тексте «в пятницу»."
+   "caption": "posts/028/caption-en.txt",
+   "count": "Выкладывать в понедельник-среду: срок «к вечеру пятницы»."
   },
   {
    "lang": "en",
@@ -3997,32 +3349,6 @@
    ],
    "caption": "posts/N35/caption-tr.txt",
    "count": "«5 дней» считать от дня публикации."
-  },
-  {
-   "lang": "ru",
-   "id": "064",
-   "kind": "single",
-   "when": "2026-12-31T11:00:00.000Z",
-   "local": "2026-12-31 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/064/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/064/caption-ru.txt",
-   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
-  },
-  {
-   "lang": "tr",
-   "id": "064",
-   "kind": "single",
-   "when": "2026-12-31T11:00:00.000Z",
-   "local": "2026-12-31 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/064/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/064/caption-tr.txt",
-   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
   },
   {
    "lang": "en",
@@ -4065,19 +3391,6 @@
   },
   {
    "lang": "en",
-   "id": "064",
-   "kind": "single",
-   "when": "2026-12-31T19:00:00.000Z",
-   "local": "2026-12-31 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/064/en-4x5-01.jpg"
-   ],
-   "caption": "posts/064/caption-en.txt",
-   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
-  },
-  {
-   "lang": "en",
    "id": "N49",
    "kind": "native",
    "when": "2027-01-01T01:30:00.000Z",
@@ -4117,29 +3430,29 @@
   },
   {
    "lang": "ru",
-   "id": "039",
-   "kind": "single",
+   "id": "N23",
+   "kind": "native",
    "when": "2027-01-01T11:00:00.000Z",
    "local": "2027-01-01 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/039/ru-4x5-01.jpg"
+    "posts/N23/ru-4x5-01.jpg"
    ],
-   "caption": "posts/039/caption-ru.txt",
-   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
+   "caption": "posts/N23/caption-ru.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "tr",
-   "id": "039",
-   "kind": "single",
+   "id": "N23",
+   "kind": "native",
    "when": "2027-01-01T11:00:00.000Z",
    "local": "2027-01-01 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/039/tr-4x5-01.jpg"
+    "posts/N23/tr-4x5-01.jpg"
    ],
-   "caption": "posts/039/caption-tr.txt",
-   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
+   "caption": "posts/N23/caption-tr.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -4182,16 +3495,16 @@
   },
   {
    "lang": "en",
-   "id": "039",
-   "kind": "single",
+   "id": "N23",
+   "kind": "native",
    "when": "2027-01-01T19:00:00.000Z",
    "local": "2027-01-01 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/039/en-4x5-01.jpg"
+    "posts/N23/en-4x5-01.jpg"
    ],
-   "caption": "posts/039/caption-en.txt",
-   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
+   "caption": "posts/N23/caption-en.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -4231,32 +3544,6 @@
    ],
    "caption": "posts/058/caption-tr.txt",
    "count": "«Завтра утром» считать от дня публикации."
-  },
-  {
-   "lang": "ru",
-   "id": "059",
-   "kind": "single",
-   "when": "2027-01-02T11:00:00.000Z",
-   "local": "2027-01-02 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/059/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/059/caption-ru.txt",
-   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
-  },
-  {
-   "lang": "tr",
-   "id": "059",
-   "kind": "single",
-   "when": "2027-01-02T11:00:00.000Z",
-   "local": "2027-01-02 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/059/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/059/caption-tr.txt",
-   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
   },
   {
    "lang": "en",
@@ -4300,19 +3587,6 @@
    ],
    "caption": "posts/N46/caption-tr.txt",
    "count": "«Завтра вечером» считать от дня публикации."
-  },
-  {
-   "lang": "en",
-   "id": "059",
-   "kind": "single",
-   "when": "2027-01-02T19:00:00.000Z",
-   "local": "2027-01-02 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/059/en-4x5-01.jpg"
-   ],
-   "caption": "posts/059/caption-en.txt",
-   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
   },
   {
    "lang": "en",
@@ -4363,29 +3637,29 @@
   },
   {
    "lang": "ru",
-   "id": "N39",
-   "kind": "native",
+   "id": "039",
+   "kind": "single",
    "when": "2027-01-03T11:00:00.000Z",
    "local": "2027-01-03 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N39/ru-4x5-01.jpg"
+    "posts/039/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N39/caption-ru.txt",
-   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
+   "caption": "posts/039/caption-ru.txt",
+   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
   },
   {
    "lang": "tr",
-   "id": "N39",
-   "kind": "native",
+   "id": "039",
+   "kind": "single",
    "when": "2027-01-03T11:00:00.000Z",
    "local": "2027-01-03 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N39/tr-4x5-01.jpg"
+    "posts/039/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N39/caption-tr.txt",
-   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
+   "caption": "posts/039/caption-tr.txt",
+   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
   },
   {
    "lang": "en",
@@ -4428,16 +3702,16 @@
   },
   {
    "lang": "en",
-   "id": "N39",
-   "kind": "native",
+   "id": "039",
+   "kind": "single",
    "when": "2027-01-03T19:00:00.000Z",
    "local": "2027-01-03 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/N39/en-4x5-01.jpg"
+    "posts/039/en-4x5-01.jpg"
    ],
-   "caption": "posts/N39/caption-en.txt",
-   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
+   "caption": "posts/039/caption-en.txt",
+   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
   },
   {
    "lang": "en",
@@ -4485,32 +3759,6 @@
    "count": "«На этой неделе», «в этом месяце»: выкладывать в начале недели и не в конце месяца."
   },
   {
-   "lang": "ru",
-   "id": "048",
-   "kind": "single",
-   "when": "2027-01-04T11:00:00.000Z",
-   "local": "2027-01-04 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/048/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/048/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "tr",
-   "id": "048",
-   "kind": "single",
-   "when": "2027-01-04T11:00:00.000Z",
-   "local": "2027-01-04 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/048/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/048/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
    "lang": "en",
    "id": "082",
    "kind": "carousel",
@@ -4554,19 +3802,6 @@
   },
   {
    "lang": "en",
-   "id": "048",
-   "kind": "single",
-   "when": "2027-01-04T19:00:00.000Z",
-   "local": "2027-01-04 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/048/en-4x5-01.jpg"
-   ],
-   "caption": "posts/048/caption-en.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "en",
    "id": "079",
    "kind": "single",
    "when": "2027-01-05T01:30:00.000Z",
@@ -4606,29 +3841,35 @@
   },
   {
    "lang": "ru",
-   "id": "053",
-   "kind": "single",
+   "id": "032",
+   "kind": "carousel",
    "when": "2027-01-05T11:00:00.000Z",
    "local": "2027-01-05 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/053/ru-4x5-01.jpg"
+    "posts/032/ru-4x5-01.jpg",
+    "posts/032/ru-4x5-02.jpg",
+    "posts/032/ru-4x5-03.jpg",
+    "posts/032/ru-4x5-04.jpg"
    ],
-   "caption": "posts/053/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
+   "caption": "posts/032/caption-ru.txt",
+   "count": "«На этой неделе», «в этом месяце»: выкладывать в начале недели и не в конце месяца."
   },
   {
    "lang": "tr",
-   "id": "053",
-   "kind": "single",
+   "id": "032",
+   "kind": "carousel",
    "when": "2027-01-05T11:00:00.000Z",
    "local": "2027-01-05 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/053/tr-4x5-01.jpg"
+    "posts/032/tr-4x5-01.jpg",
+    "posts/032/tr-4x5-02.jpg",
+    "posts/032/tr-4x5-03.jpg",
+    "posts/032/tr-4x5-04.jpg"
    ],
-   "caption": "posts/053/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
+   "caption": "posts/032/caption-tr.txt",
+   "count": "«На этой неделе», «в этом месяце»: выкладывать в начале недели и не в конце месяца."
   },
   {
    "lang": "en",
@@ -4677,16 +3918,19 @@
   },
   {
    "lang": "en",
-   "id": "053",
-   "kind": "single",
+   "id": "032",
+   "kind": "carousel",
    "when": "2027-01-05T19:00:00.000Z",
    "local": "2027-01-05 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/053/en-4x5-01.jpg"
+    "posts/032/en-4x5-01.jpg",
+    "posts/032/en-4x5-02.jpg",
+    "posts/032/en-4x5-03.jpg",
+    "posts/032/en-4x5-04.jpg"
    ],
-   "caption": "posts/053/caption-en.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
+   "caption": "posts/032/caption-en.txt",
+   "count": "«На этой неделе», «в этом месяце»: выкладывать в начале недели и не в конце месяца."
   },
   {
    "lang": "en",
@@ -4728,32 +3972,6 @@
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
   },
   {
-   "lang": "ru",
-   "id": "N33",
-   "kind": "native",
-   "when": "2027-01-06T11:00:00.000Z",
-   "local": "2027-01-06 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N33/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N33/caption-ru.txt",
-   "count": "Выкладывать в понедельник-среду: в тексте «в пятницу»."
-  },
-  {
-   "lang": "tr",
-   "id": "N33",
-   "kind": "native",
-   "when": "2027-01-06T11:00:00.000Z",
-   "local": "2027-01-06 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N33/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N33/caption-tr.txt",
-   "count": "Выкладывать в понедельник-среду: в тексте «в пятницу»."
-  },
-  {
    "lang": "en",
    "id": "070",
    "kind": "promo",
@@ -4791,19 +4009,6 @@
    ],
    "caption": "posts/079/caption-tr.txt",
    "count": "Выкладывать в понедельник-среду: срок «до конца недели»."
-  },
-  {
-   "lang": "en",
-   "id": "077",
-   "kind": "single",
-   "when": "2027-01-06T19:00:00.000Z",
-   "local": "2027-01-06 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/077/en-4x5-01.jpg"
-   ],
-   "caption": "posts/077/caption-en.txt",
-   "count": "Выкладывать в среду-пятницу: речь о ближайших выходных."
   },
   {
    "lang": "en",
@@ -4850,29 +4055,29 @@
   },
   {
    "lang": "ru",
-   "id": "077",
+   "id": "044",
    "kind": "single",
    "when": "2027-01-07T11:00:00.000Z",
    "local": "2027-01-07 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/077/ru-4x5-01.jpg"
+    "posts/044/ru-4x5-01.jpg"
    ],
-   "caption": "posts/077/caption-ru.txt",
-   "count": "Выкладывать в среду-пятницу: речь о ближайших выходных."
+   "caption": "posts/044/caption-ru.txt",
+   "count": "«2 недели» считать от дня публикации."
   },
   {
    "lang": "tr",
-   "id": "077",
+   "id": "044",
    "kind": "single",
    "when": "2027-01-07T11:00:00.000Z",
    "local": "2027-01-07 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/077/tr-4x5-01.jpg"
+    "posts/044/tr-4x5-01.jpg"
    ],
-   "caption": "posts/077/caption-tr.txt",
-   "count": "Выкладывать в среду-пятницу: речь о ближайших выходных."
+   "caption": "posts/044/caption-tr.txt",
+   "count": "«2 недели» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -4915,16 +4120,16 @@
   },
   {
    "lang": "en",
-   "id": "086",
+   "id": "044",
    "kind": "single",
    "when": "2027-01-07T19:00:00.000Z",
    "local": "2027-01-07 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/086/en-4x5-01.jpg"
+    "posts/044/en-4x5-01.jpg"
    ],
-   "caption": "posts/086/caption-en.txt",
-   "count": "Выкладывать в четверг-субботу: речь о ближайшей субботе."
+   "caption": "posts/044/caption-en.txt",
+   "count": "«2 недели» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -4966,32 +4171,6 @@
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
   },
   {
-   "lang": "ru",
-   "id": "086",
-   "kind": "single",
-   "when": "2027-01-08T11:00:00.000Z",
-   "local": "2027-01-08 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/086/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/086/caption-ru.txt",
-   "count": "Выкладывать в четверг-субботу: речь о ближайшей субботе."
-  },
-  {
-   "lang": "tr",
-   "id": "086",
-   "kind": "single",
-   "when": "2027-01-08T11:00:00.000Z",
-   "local": "2027-01-08 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/086/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/086/caption-tr.txt",
-   "count": "Выкладывать в четверг-субботу: речь о ближайшей субботе."
-  },
-  {
    "lang": "en",
    "id": "075",
    "kind": "promo",
@@ -5029,19 +4208,6 @@
    ],
    "caption": "posts/087/caption-tr.txt",
    "count": "Выкладывать вечером. «Завтра» считать от дня публикации."
-  },
-  {
-   "lang": "en",
-   "id": "093",
-   "kind": "single",
-   "when": "2027-01-08T19:00:00.000Z",
-   "local": "2027-01-08 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/093/en-4x5-01.jpg"
-   ],
-   "caption": "posts/093/caption-en.txt",
-   "count": "«В течение недели» считать от дня публикации."
   },
   {
    "lang": "en",
@@ -5086,29 +4252,29 @@
   },
   {
    "lang": "ru",
-   "id": "N54",
+   "id": "N27",
    "kind": "native",
    "when": "2027-01-09T11:00:00.000Z",
    "local": "2027-01-09 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N54/ru-4x5-01.jpg"
+    "posts/N27/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N54/caption-ru.txt",
-   "count": "«Завтра» считать от дня публикации."
+   "caption": "posts/N27/caption-ru.txt",
+   "count": "Без срока."
   },
   {
    "lang": "tr",
-   "id": "N54",
+   "id": "N27",
    "kind": "native",
    "when": "2027-01-09T11:00:00.000Z",
    "local": "2027-01-09 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N54/tr-4x5-01.jpg"
+    "posts/N27/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N54/caption-tr.txt",
-   "count": "«Завтра» считать от дня публикации."
+   "caption": "posts/N27/caption-tr.txt",
+   "count": "Без срока."
   },
   {
    "lang": "en",
@@ -5151,16 +4317,16 @@
   },
   {
    "lang": "en",
-   "id": "N58",
+   "id": "N27",
    "kind": "native",
    "when": "2027-01-09T19:00:00.000Z",
    "local": "2027-01-09 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/N58/en-4x5-01.jpg"
+    "posts/N27/en-4x5-01.jpg"
    ],
-   "caption": "posts/N58/caption-en.txt",
-   "count": "Выкладывать с 1 по 10 число: срок «до 15-го»."
+   "caption": "posts/N27/caption-en.txt",
+   "count": "Без срока."
   },
   {
    "lang": "en",
@@ -5202,32 +4368,6 @@
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
   },
   {
-   "lang": "ru",
-   "id": "093",
-   "kind": "single",
-   "when": "2027-01-10T11:00:00.000Z",
-   "local": "2027-01-10 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/093/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/093/caption-ru.txt",
-   "count": "«В течение недели» считать от дня публикации."
-  },
-  {
-   "lang": "tr",
-   "id": "093",
-   "kind": "single",
-   "when": "2027-01-10T11:00:00.000Z",
-   "local": "2027-01-10 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/093/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/093/caption-tr.txt",
-   "count": "«В течение недели» считать от дня публикации."
-  },
-  {
    "lang": "en",
    "id": "080",
    "kind": "promo",
@@ -5267,19 +4407,6 @@
    "count": "«3 недели» считать от дня публикации."
   },
   {
-   "lang": "en",
-   "id": "098",
-   "kind": "single",
-   "when": "2027-01-10T19:00:00.000Z",
-   "local": "2027-01-10 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/098/en-4x5-01.jpg"
-   ],
-   "caption": "posts/098/caption-en.txt",
-   "count": "«2 недели» считать от дня публикации."
-  },
-  {
    "lang": "ru",
    "id": "073",
    "kind": "single",
@@ -5307,28 +4434,28 @@
   },
   {
    "lang": "ru",
-   "id": "056",
-   "kind": "single",
+   "id": "N13",
+   "kind": "native",
    "when": "2027-01-11T11:00:00.000Z",
    "local": "2027-01-11 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/056/ru-4x5-01.jpg"
+    "posts/N13/ru-4x5-01.jpg"
    ],
-   "caption": "posts/056/caption-ru.txt",
+   "caption": "posts/N13/caption-ru.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "056",
-   "kind": "single",
+   "id": "N13",
+   "kind": "native",
    "when": "2027-01-11T11:00:00.000Z",
    "local": "2027-01-11 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/056/tr-4x5-01.jpg"
+    "posts/N13/tr-4x5-01.jpg"
    ],
-   "caption": "posts/056/caption-tr.txt",
+   "caption": "posts/N13/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -5372,15 +4499,15 @@
   },
   {
    "lang": "en",
-   "id": "056",
+   "id": "026",
    "kind": "single",
    "when": "2027-01-11T19:00:00.000Z",
    "local": "2027-01-11 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/056/en-4x5-01.jpg"
+    "posts/026/en-4x5-01.jpg"
    ],
-   "caption": "posts/056/caption-en.txt",
+   "caption": "posts/026/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -5421,32 +4548,6 @@
    ],
    "caption": "posts/N44/caption-tr.txt",
    "count": "Выкладывать утром. «10 дней» считать от дня публикации."
-  },
-  {
-   "lang": "ru",
-   "id": "063",
-   "kind": "single",
-   "when": "2027-01-12T11:00:00.000Z",
-   "local": "2027-01-12 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/063/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/063/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "tr",
-   "id": "063",
-   "kind": "single",
-   "when": "2027-01-12T11:00:00.000Z",
-   "local": "2027-01-12 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/063/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/063/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "en",
@@ -5500,19 +4601,6 @@
   },
   {
    "lang": "en",
-   "id": "063",
-   "kind": "single",
-   "when": "2027-01-12T19:00:00.000Z",
-   "local": "2027-01-12 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/063/en-4x5-01.jpg"
-   ],
-   "caption": "posts/063/caption-en.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "en",
    "id": "099",
    "kind": "single",
    "when": "2027-01-13T01:30:00.000Z",
@@ -5552,29 +4640,29 @@
   },
   {
    "lang": "ru",
-   "id": "098",
+   "id": "034",
    "kind": "single",
    "when": "2027-01-13T11:00:00.000Z",
    "local": "2027-01-13 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/098/ru-4x5-01.jpg"
+    "posts/034/ru-4x5-01.jpg"
    ],
-   "caption": "posts/098/caption-ru.txt",
-   "count": "«2 недели» считать от дня публикации."
+   "caption": "posts/034/caption-ru.txt",
+   "count": "Выкладывать в понедельник-среду: срок «до выходных»."
   },
   {
    "lang": "tr",
-   "id": "098",
+   "id": "034",
    "kind": "single",
    "when": "2027-01-13T11:00:00.000Z",
    "local": "2027-01-13 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/098/tr-4x5-01.jpg"
+    "posts/034/tr-4x5-01.jpg"
    ],
-   "caption": "posts/098/caption-tr.txt",
-   "count": "«2 недели» считать от дня публикации."
+   "caption": "posts/034/caption-tr.txt",
+   "count": "Выкладывать в понедельник-среду: срок «до выходных»."
   },
   {
    "lang": "en",
@@ -5618,6 +4706,19 @@
    ],
    "caption": "posts/C09/caption-tr.txt",
    "count": "«3 дня» и «неделю» считать от дня публикации; выкладывать вечером."
+  },
+  {
+   "lang": "en",
+   "id": "034",
+   "kind": "single",
+   "when": "2027-01-13T19:00:00.000Z",
+   "local": "2027-01-13 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/034/en-4x5-01.jpg"
+   ],
+   "caption": "posts/034/caption-en.txt",
+   "count": "Выкладывать в понедельник-среду: срок «до выходных»."
   },
   {
    "lang": "ru",
@@ -5711,6 +4812,32 @@
    "count": "«3 дня» считать от дня публикации."
   },
   {
+   "lang": "ru",
+   "id": "046",
+   "kind": "single",
+   "when": "2027-01-15T11:00:00.000Z",
+   "local": "2027-01-15 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/046/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/046/caption-ru.txt",
+   "count": "«3 дня» считать от дня публикации."
+  },
+  {
+   "lang": "tr",
+   "id": "046",
+   "kind": "single",
+   "when": "2027-01-15T11:00:00.000Z",
+   "local": "2027-01-15 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/046/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/046/caption-tr.txt",
+   "count": "«3 дня» считать от дня публикации."
+  },
+  {
    "lang": "en",
    "id": "085",
    "kind": "promo",
@@ -5722,6 +4849,19 @@
    ],
    "caption": "posts/085/caption-en.txt",
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
+  },
+  {
+   "lang": "en",
+   "id": "046",
+   "kind": "single",
+   "when": "2027-01-15T19:00:00.000Z",
+   "local": "2027-01-15 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/046/en-4x5-01.jpg"
+   ],
+   "caption": "posts/046/caption-en.txt",
+   "count": "«3 дня» считать от дня публикации."
   },
   {
    "lang": "ru",
@@ -5789,6 +4929,36 @@
    "count": "Выкладывать утром: «сегодня»."
   },
   {
+   "lang": "ru",
+   "id": "C02",
+   "kind": "carousel",
+   "when": "2027-01-17T11:00:00.000Z",
+   "local": "2027-01-17 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/C02/ru-4x5-01.jpg",
+    "posts/C02/ru-4x5-02.jpg",
+    "posts/C02/ru-4x5-03.jpg"
+   ],
+   "caption": "posts/C02/caption-ru.txt",
+   "count": "«3 дня» и «7 дней» считать от дня публикации."
+  },
+  {
+   "lang": "tr",
+   "id": "C02",
+   "kind": "carousel",
+   "when": "2027-01-17T11:00:00.000Z",
+   "local": "2027-01-17 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/C02/tr-4x5-01.jpg",
+    "posts/C02/tr-4x5-02.jpg",
+    "posts/C02/tr-4x5-03.jpg"
+   ],
+   "caption": "posts/C02/caption-tr.txt",
+   "count": "«3 дня» и «7 дней» считать от дня публикации."
+  },
+  {
    "lang": "en",
    "id": "090",
    "kind": "promo",
@@ -5800,6 +4970,21 @@
    ],
    "caption": "posts/090/caption-en.txt",
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
+  },
+  {
+   "lang": "en",
+   "id": "C02",
+   "kind": "carousel",
+   "when": "2027-01-17T19:00:00.000Z",
+   "local": "2027-01-17 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/C02/en-4x5-01.jpg",
+    "posts/C02/en-4x5-02.jpg",
+    "posts/C02/en-4x5-03.jpg"
+   ],
+   "caption": "posts/C02/caption-en.txt",
+   "count": "«3 дня» и «7 дней» считать от дня публикации."
   },
   {
    "lang": "ru",
@@ -5832,32 +5017,6 @@
    ],
    "caption": "posts/C06/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в понедельник или вторник."
-  },
-  {
-   "lang": "ru",
-   "id": "N42",
-   "kind": "native",
-   "when": "2027-01-18T11:00:00.000Z",
-   "local": "2027-01-18 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N42/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N42/caption-ru.txt",
-   "count": "Выкладывать в понедельник или вторник: срок «до четверга»."
-  },
-  {
-   "lang": "tr",
-   "id": "N42",
-   "kind": "native",
-   "when": "2027-01-18T11:00:00.000Z",
-   "local": "2027-01-18 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N42/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N42/caption-tr.txt",
-   "count": "Выкладывать в понедельник или вторник: срок «до четверга»."
   },
   {
    "lang": "en",
@@ -5899,19 +5058,6 @@
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
-   "lang": "en",
-   "id": "N42",
-   "kind": "native",
-   "when": "2027-01-18T19:00:00.000Z",
-   "local": "2027-01-18 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/N42/en-4x5-01.jpg"
-   ],
-   "caption": "posts/N42/caption-en.txt",
-   "count": "Выкладывать в понедельник или вторник: срок «до четверга»."
-  },
-  {
    "lang": "ru",
    "id": "090",
    "kind": "promo",
@@ -5939,28 +5085,28 @@
   },
   {
    "lang": "ru",
-   "id": "069",
+   "id": "026",
    "kind": "single",
    "when": "2027-01-19T11:00:00.000Z",
    "local": "2027-01-19 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/069/ru-4x5-01.jpg"
+    "posts/026/ru-4x5-01.jpg"
    ],
-   "caption": "posts/069/caption-ru.txt",
+   "caption": "posts/026/caption-ru.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "069",
+   "id": "026",
    "kind": "single",
    "when": "2027-01-19T11:00:00.000Z",
    "local": "2027-01-19 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/069/tr-4x5-01.jpg"
+    "posts/026/tr-4x5-01.jpg"
    ],
-   "caption": "posts/069/caption-tr.txt",
+   "caption": "posts/026/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -6004,15 +5150,15 @@
   },
   {
    "lang": "en",
-   "id": "069",
-   "kind": "single",
+   "id": "N19",
+   "kind": "native",
    "when": "2027-01-19T19:00:00.000Z",
    "local": "2027-01-19 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/069/en-4x5-01.jpg"
+    "posts/N19/en-4x5-01.jpg"
    ],
-   "caption": "posts/069/caption-en.txt",
+   "caption": "posts/N19/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -6081,6 +5227,32 @@
    "count": "«Завтра» считать от дня публикации."
   },
   {
+   "lang": "ru",
+   "id": "N36",
+   "kind": "native",
+   "when": "2027-01-21T11:00:00.000Z",
+   "local": "2027-01-21 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/N36/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/N36/caption-ru.txt",
+   "count": "Выкладывать в понедельник-четверг: срок «до выходных»."
+  },
+  {
+   "lang": "tr",
+   "id": "N36",
+   "kind": "native",
+   "when": "2027-01-21T11:00:00.000Z",
+   "local": "2027-01-21 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N36/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N36/caption-tr.txt",
+   "count": "Выкладывать в понедельник-четверг: срок «до выходных»."
+  },
+  {
    "lang": "en",
    "id": "100",
    "kind": "promo",
@@ -6092,6 +5264,19 @@
    ],
    "caption": "posts/100/caption-en.txt",
    "count": "Без срока. Только «скоро», без дат и без «скачай»."
+  },
+  {
+   "lang": "en",
+   "id": "N36",
+   "kind": "native",
+   "when": "2027-01-21T19:00:00.000Z",
+   "local": "2027-01-21 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/N36/en-4x5-01.jpg"
+   ],
+   "caption": "posts/N36/caption-en.txt",
+   "count": "Выкладывать в понедельник-четверг: срок «до выходных»."
   },
   {
    "lang": "ru",
@@ -6160,6 +5345,54 @@
   },
   {
    "lang": "ru",
+   "id": "C04",
+   "kind": "carousel",
+   "when": "2027-01-23T11:00:00.000Z",
+   "local": "2027-01-23 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/C04/ru-4x5-01.jpg",
+    "posts/C04/ru-4x5-02.jpg",
+    "posts/C04/ru-4x5-03.jpg",
+    "posts/C04/ru-4x5-04.jpg"
+   ],
+   "caption": "posts/C04/caption-ru.txt",
+   "count": "«На этой неделе» и «в понедельник»: выкладывать в пятницу-воскресенье."
+  },
+  {
+   "lang": "tr",
+   "id": "C04",
+   "kind": "carousel",
+   "when": "2027-01-23T11:00:00.000Z",
+   "local": "2027-01-23 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/C04/tr-4x5-01.jpg",
+    "posts/C04/tr-4x5-02.jpg",
+    "posts/C04/tr-4x5-03.jpg",
+    "posts/C04/tr-4x5-04.jpg"
+   ],
+   "caption": "posts/C04/caption-tr.txt",
+   "count": "«На этой неделе» и «в понедельник»: выкладывать в пятницу-воскресенье."
+  },
+  {
+   "lang": "en",
+   "id": "C04",
+   "kind": "carousel",
+   "when": "2027-01-23T19:00:00.000Z",
+   "local": "2027-01-23 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/C04/en-4x5-01.jpg",
+    "posts/C04/en-4x5-02.jpg",
+    "posts/C04/en-4x5-03.jpg",
+    "posts/C04/en-4x5-04.jpg"
+   ],
+   "caption": "posts/C04/caption-en.txt",
+   "count": "«На этой неделе» и «в понедельник»: выкладывать в пятницу-воскресенье."
+  },
+  {
+   "lang": "ru",
    "id": "N53",
    "kind": "native",
    "when": "2027-01-25T06:30:00.000Z",
@@ -6186,28 +5419,28 @@
   },
   {
    "lang": "ru",
-   "id": "074",
-   "kind": "single",
+   "id": "N19",
+   "kind": "native",
    "when": "2027-01-25T11:00:00.000Z",
    "local": "2027-01-25 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/074/ru-4x5-01.jpg"
+    "posts/N19/ru-4x5-01.jpg"
    ],
-   "caption": "posts/074/caption-ru.txt",
+   "caption": "posts/N19/caption-ru.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "074",
-   "kind": "single",
+   "id": "N19",
+   "kind": "native",
    "when": "2027-01-25T11:00:00.000Z",
    "local": "2027-01-25 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/074/tr-4x5-01.jpg"
+    "posts/N19/tr-4x5-01.jpg"
    ],
-   "caption": "posts/074/caption-tr.txt",
+   "caption": "posts/N19/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -6251,15 +5484,15 @@
   },
   {
    "lang": "en",
-   "id": "074",
+   "id": "038",
    "kind": "single",
    "when": "2027-01-25T19:00:00.000Z",
    "local": "2027-01-25 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/074/en-4x5-01.jpg"
+    "posts/038/en-4x5-01.jpg"
    ],
-   "caption": "posts/074/caption-en.txt",
+   "caption": "posts/038/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -6289,32 +5522,6 @@
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
-   "lang": "ru",
-   "id": "N48",
-   "kind": "native",
-   "when": "2027-01-26T11:00:00.000Z",
-   "local": "2027-01-26 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/N48/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/N48/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "tr",
-   "id": "N48",
-   "kind": "native",
-   "when": "2027-01-26T11:00:00.000Z",
-   "local": "2027-01-26 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/N48/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/N48/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
    "lang": "en",
    "id": "094",
    "kind": "single",
@@ -6328,17 +5535,121 @@
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
-   "lang": "en",
-   "id": "N48",
-   "kind": "native",
-   "when": "2027-01-26T19:00:00.000Z",
-   "local": "2027-01-26 14:00 America/New_York",
+   "lang": "ru",
+   "id": "043",
+   "kind": "single",
+   "when": "2027-01-27T11:00:00.000Z",
+   "local": "2027-01-27 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N48/en-4x5-01.jpg"
+    "posts/043/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N48/caption-en.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
+   "caption": "posts/043/caption-ru.txt",
+   "count": "Выкладывать в понедельник-среду: срок «до конца недели»."
+  },
+  {
+   "lang": "tr",
+   "id": "043",
+   "kind": "single",
+   "when": "2027-01-27T11:00:00.000Z",
+   "local": "2027-01-27 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/043/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/043/caption-tr.txt",
+   "count": "Выкладывать в понедельник-среду: срок «до конца недели»."
+  },
+  {
+   "lang": "en",
+   "id": "043",
+   "kind": "single",
+   "when": "2027-01-27T19:00:00.000Z",
+   "local": "2027-01-27 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/043/en-4x5-01.jpg"
+   ],
+   "caption": "posts/043/caption-en.txt",
+   "count": "Выкладывать в понедельник-среду: срок «до конца недели»."
+  },
+  {
+   "lang": "ru",
+   "id": "068",
+   "kind": "single",
+   "when": "2027-01-29T11:00:00.000Z",
+   "local": "2027-01-29 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/068/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/068/caption-ru.txt",
+   "count": "«7 дней» считать от дня публикации."
+  },
+  {
+   "lang": "tr",
+   "id": "068",
+   "kind": "single",
+   "when": "2027-01-29T11:00:00.000Z",
+   "local": "2027-01-29 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/068/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/068/caption-tr.txt",
+   "count": "«7 дней» считать от дня публикации."
+  },
+  {
+   "lang": "en",
+   "id": "068",
+   "kind": "single",
+   "when": "2027-01-29T19:00:00.000Z",
+   "local": "2027-01-29 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/068/en-4x5-01.jpg"
+   ],
+   "caption": "posts/068/caption-en.txt",
+   "count": "«7 дней» считать от дня публикации."
+  },
+  {
+   "lang": "ru",
+   "id": "N45",
+   "kind": "native",
+   "when": "2027-01-31T11:00:00.000Z",
+   "local": "2027-01-31 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/N45/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/N45/caption-ru.txt",
+   "count": "Выкладывать в пятницу-воскресенье: в тексте «в понедельник»."
+  },
+  {
+   "lang": "tr",
+   "id": "N45",
+   "kind": "native",
+   "when": "2027-01-31T11:00:00.000Z",
+   "local": "2027-01-31 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N45/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N45/caption-tr.txt",
+   "count": "Выкладывать в пятницу-воскресенье: в тексте «в понедельник»."
+  },
+  {
+   "lang": "en",
+   "id": "N54",
+   "kind": "native",
+   "when": "2027-01-31T19:00:00.000Z",
+   "local": "2027-01-31 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/N54/en-4x5-01.jpg"
+   ],
+   "caption": "posts/N54/caption-en.txt",
+   "count": "«Завтра» считать от дня публикации."
   },
   {
    "lang": "ru",
@@ -6367,32 +5678,6 @@
    "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
   },
   {
-   "lang": "ru",
-   "id": "083",
-   "kind": "single",
-   "when": "2027-02-01T11:00:00.000Z",
-   "local": "2027-02-01 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/083/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/083/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "tr",
-   "id": "083",
-   "kind": "single",
-   "when": "2027-02-01T11:00:00.000Z",
-   "local": "2027-02-01 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/083/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/083/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
    "lang": "en",
    "id": "089",
    "kind": "single",
@@ -6404,19 +5689,6 @@
    ],
    "caption": "posts/089/caption-en.txt",
    "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
-  },
-  {
-   "lang": "en",
-   "id": "083",
-   "kind": "single",
-   "when": "2027-02-01T19:00:00.000Z",
-   "local": "2027-02-01 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/083/en-4x5-01.jpg"
-   ],
-   "caption": "posts/083/caption-en.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "ru",
@@ -6446,28 +5718,28 @@
   },
   {
    "lang": "ru",
-   "id": "N51",
-   "kind": "native",
+   "id": "038",
+   "kind": "single",
    "when": "2027-02-02T11:00:00.000Z",
    "local": "2027-02-02 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N51/ru-4x5-01.jpg"
+    "posts/038/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N51/caption-ru.txt",
+   "caption": "posts/038/caption-ru.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "N51",
-   "kind": "native",
+   "id": "038",
+   "kind": "single",
    "when": "2027-02-02T11:00:00.000Z",
    "local": "2027-02-02 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N51/tr-4x5-01.jpg"
+    "posts/038/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N51/caption-tr.txt",
+   "caption": "posts/038/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
@@ -6488,42 +5760,94 @@
   },
   {
    "lang": "en",
-   "id": "N51",
-   "kind": "native",
+   "id": "048",
+   "kind": "single",
    "when": "2027-02-02T19:00:00.000Z",
    "local": "2027-02-02 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/N51/en-4x5-01.jpg"
+    "posts/048/en-4x5-01.jpg"
    ],
-   "caption": "posts/N51/caption-en.txt",
+   "caption": "posts/048/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "ru",
-   "id": "N58",
-   "kind": "native",
-   "when": "2027-02-03T11:00:00.000Z",
-   "local": "2027-02-03 14:00 Europe/Moscow",
+   "id": "059",
+   "kind": "single",
+   "when": "2027-02-04T11:00:00.000Z",
+   "local": "2027-02-04 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N58/ru-4x5-01.jpg"
+    "posts/059/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N58/caption-ru.txt",
-   "count": "Выкладывать с 1 по 10 число: срок «до 15-го»."
+   "caption": "posts/059/caption-ru.txt",
+   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
   },
   {
    "lang": "tr",
-   "id": "N58",
-   "kind": "native",
-   "when": "2027-02-03T11:00:00.000Z",
-   "local": "2027-02-03 14:00 Europe/Istanbul",
+   "id": "059",
+   "kind": "single",
+   "when": "2027-02-04T11:00:00.000Z",
+   "local": "2027-02-04 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N58/tr-4x5-01.jpg"
+    "posts/059/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N58/caption-tr.txt",
-   "count": "Выкладывать с 1 по 10 число: срок «до 15-го»."
+   "caption": "posts/059/caption-tr.txt",
+   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
+  },
+  {
+   "lang": "en",
+   "id": "059",
+   "kind": "single",
+   "when": "2027-02-04T19:00:00.000Z",
+   "local": "2027-02-04 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/059/en-4x5-01.jpg"
+   ],
+   "caption": "posts/059/caption-en.txt",
+   "count": "Выкладывать в первой половине месяца: срок «до конца месяца»."
+  },
+  {
+   "lang": "ru",
+   "id": "N39",
+   "kind": "native",
+   "when": "2027-02-06T11:00:00.000Z",
+   "local": "2027-02-06 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/N39/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/N39/caption-ru.txt",
+   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
+  },
+  {
+   "lang": "tr",
+   "id": "N39",
+   "kind": "native",
+   "when": "2027-02-06T11:00:00.000Z",
+   "local": "2027-02-06 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N39/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N39/caption-tr.txt",
+   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
+  },
+  {
+   "lang": "en",
+   "id": "N39",
+   "kind": "native",
+   "when": "2027-02-06T19:00:00.000Z",
+   "local": "2027-02-06 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/N39/en-4x5-01.jpg"
+   ],
+   "caption": "posts/N39/caption-en.txt",
+   "count": "Выкладывать в первой половине месяца: срок «в этом месяце»."
   },
   {
    "lang": "ru",
@@ -6559,128 +5883,574 @@
   },
   {
    "lang": "ru",
-   "id": "C08",
-   "kind": "carousel",
+   "id": "048",
+   "kind": "single",
    "when": "2027-02-08T11:00:00.000Z",
    "local": "2027-02-08 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/C08/ru-4x5-01.jpg",
-    "posts/C08/ru-4x5-02.jpg",
-    "posts/C08/ru-4x5-03.jpg",
-    "posts/C08/ru-4x5-04.jpg"
+    "posts/048/ru-4x5-01.jpg"
    ],
-   "caption": "posts/C08/caption-ru.txt",
-   "count": "«На этой неделе» и «в этом месяце»: выкладывать в начале недели и в первой половине месяца."
+   "caption": "posts/048/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "C08",
-   "kind": "carousel",
+   "id": "048",
+   "kind": "single",
    "when": "2027-02-08T11:00:00.000Z",
    "local": "2027-02-08 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/C08/tr-4x5-01.jpg",
-    "posts/C08/tr-4x5-02.jpg",
-    "posts/C08/tr-4x5-03.jpg",
-    "posts/C08/tr-4x5-04.jpg"
+    "posts/048/tr-4x5-01.jpg"
    ],
-   "caption": "posts/C08/caption-tr.txt",
-   "count": "«На этой неделе» и «в этом месяце»: выкладывать в начале недели и в первой половине месяца."
+   "caption": "posts/048/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "en",
-   "id": "C08",
-   "kind": "carousel",
+   "id": "053",
+   "kind": "single",
    "when": "2027-02-08T19:00:00.000Z",
    "local": "2027-02-08 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/C08/en-4x5-01.jpg",
-    "posts/C08/en-4x5-02.jpg",
-    "posts/C08/en-4x5-03.jpg",
-    "posts/C08/en-4x5-04.jpg"
+    "posts/053/en-4x5-01.jpg"
    ],
-   "caption": "posts/C08/caption-en.txt",
-   "count": "«На этой неделе» и «в этом месяце»: выкладывать в начале недели и в первой половине месяца."
-  },
-  {
-   "lang": "ru",
-   "id": "088",
-   "kind": "single",
-   "when": "2027-02-09T11:00:00.000Z",
-   "local": "2027-02-09 14:00 Europe/Moscow",
-   "slot": "d",
-   "images": [
-    "posts/088/ru-4x5-01.jpg"
-   ],
-   "caption": "posts/088/caption-ru.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "tr",
-   "id": "088",
-   "kind": "single",
-   "when": "2027-02-09T11:00:00.000Z",
-   "local": "2027-02-09 14:00 Europe/Istanbul",
-   "slot": "d",
-   "images": [
-    "posts/088/tr-4x5-01.jpg"
-   ],
-   "caption": "posts/088/caption-tr.txt",
-   "count": "«На этой неделе»: выкладывать в начале недели."
-  },
-  {
-   "lang": "en",
-   "id": "088",
-   "kind": "single",
-   "when": "2027-02-09T19:00:00.000Z",
-   "local": "2027-02-09 14:00 America/New_York",
-   "slot": "d",
-   "images": [
-    "posts/088/en-4x5-01.jpg"
-   ],
-   "caption": "posts/088/caption-en.txt",
+   "caption": "posts/053/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "ru",
-   "id": "N57",
+   "id": "N33",
    "kind": "native",
-   "when": "2027-02-15T11:00:00.000Z",
-   "local": "2027-02-15 14:00 Europe/Moscow",
+   "when": "2027-02-10T11:00:00.000Z",
+   "local": "2027-02-10 14:00 Europe/Moscow",
    "slot": "d",
    "images": [
-    "posts/N57/ru-4x5-01.jpg"
+    "posts/N33/ru-4x5-01.jpg"
    ],
-   "caption": "posts/N57/caption-ru.txt",
+   "caption": "posts/N33/caption-ru.txt",
+   "count": "Выкладывать в понедельник-среду: в тексте «в пятницу»."
+  },
+  {
+   "lang": "tr",
+   "id": "N33",
+   "kind": "native",
+   "when": "2027-02-10T11:00:00.000Z",
+   "local": "2027-02-10 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N33/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N33/caption-tr.txt",
+   "count": "Выкладывать в понедельник-среду: в тексте «в пятницу»."
+  },
+  {
+   "lang": "en",
+   "id": "N33",
+   "kind": "native",
+   "when": "2027-02-10T19:00:00.000Z",
+   "local": "2027-02-10 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/N33/en-4x5-01.jpg"
+   ],
+   "caption": "posts/N33/caption-en.txt",
+   "count": "Выкладывать в понедельник-среду: в тексте «в пятницу»."
+  },
+  {
+   "lang": "ru",
+   "id": "077",
+   "kind": "single",
+   "when": "2027-02-12T11:00:00.000Z",
+   "local": "2027-02-12 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/077/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/077/caption-ru.txt",
+   "count": "Выкладывать в среду-пятницу: речь о ближайших выходных."
+  },
+  {
+   "lang": "tr",
+   "id": "077",
+   "kind": "single",
+   "when": "2027-02-12T11:00:00.000Z",
+   "local": "2027-02-12 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/077/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/077/caption-tr.txt",
+   "count": "Выкладывать в среду-пятницу: речь о ближайших выходных."
+  },
+  {
+   "lang": "en",
+   "id": "077",
+   "kind": "single",
+   "when": "2027-02-12T19:00:00.000Z",
+   "local": "2027-02-12 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/077/en-4x5-01.jpg"
+   ],
+   "caption": "posts/077/caption-en.txt",
+   "count": "Выкладывать в среду-пятницу: речь о ближайших выходных."
+  },
+  {
+   "lang": "ru",
+   "id": "N54",
+   "kind": "native",
+   "when": "2027-02-14T11:00:00.000Z",
+   "local": "2027-02-14 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/N54/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/N54/caption-ru.txt",
+   "count": "«Завтра» считать от дня публикации."
+  },
+  {
+   "lang": "tr",
+   "id": "N54",
+   "kind": "native",
+   "when": "2027-02-14T11:00:00.000Z",
+   "local": "2027-02-14 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N54/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N54/caption-tr.txt",
+   "count": "«Завтра» считать от дня публикации."
+  },
+  {
+   "lang": "en",
+   "id": "093",
+   "kind": "single",
+   "when": "2027-02-14T19:00:00.000Z",
+   "local": "2027-02-14 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/093/en-4x5-01.jpg"
+   ],
+   "caption": "posts/093/caption-en.txt",
+   "count": "«В течение недели» считать от дня публикации."
+  },
+  {
+   "lang": "ru",
+   "id": "053",
+   "kind": "single",
+   "when": "2027-02-16T11:00:00.000Z",
+   "local": "2027-02-16 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/053/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/053/caption-ru.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "tr",
-   "id": "N57",
-   "kind": "native",
-   "when": "2027-02-15T11:00:00.000Z",
-   "local": "2027-02-15 14:00 Europe/Istanbul",
+   "id": "053",
+   "kind": "single",
+   "when": "2027-02-16T11:00:00.000Z",
+   "local": "2027-02-16 14:00 Europe/Istanbul",
    "slot": "d",
    "images": [
-    "posts/N57/tr-4x5-01.jpg"
+    "posts/053/tr-4x5-01.jpg"
    ],
-   "caption": "posts/N57/caption-tr.txt",
+   "caption": "posts/053/caption-tr.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   },
   {
    "lang": "en",
-   "id": "N57",
-   "kind": "native",
-   "when": "2027-02-15T19:00:00.000Z",
-   "local": "2027-02-15 14:00 America/New_York",
+   "id": "056",
+   "kind": "single",
+   "when": "2027-02-16T19:00:00.000Z",
+   "local": "2027-02-16 14:00 America/New_York",
    "slot": "d",
    "images": [
-    "posts/N57/en-4x5-01.jpg"
+    "posts/056/en-4x5-01.jpg"
    ],
-   "caption": "posts/N57/caption-en.txt",
+   "caption": "posts/056/caption-en.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "ru",
+   "id": "064",
+   "kind": "single",
+   "when": "2027-02-18T11:00:00.000Z",
+   "local": "2027-02-18 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/064/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/064/caption-ru.txt",
+   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
+  },
+  {
+   "lang": "tr",
+   "id": "064",
+   "kind": "single",
+   "when": "2027-02-18T11:00:00.000Z",
+   "local": "2027-02-18 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/064/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/064/caption-tr.txt",
+   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
+  },
+  {
+   "lang": "en",
+   "id": "064",
+   "kind": "single",
+   "when": "2027-02-18T19:00:00.000Z",
+   "local": "2027-02-18 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/064/en-4x5-01.jpg"
+   ],
+   "caption": "posts/064/caption-en.txt",
+   "count": "Выкладывать в понедельник-четверг: речь о ближайшей субботе."
+  },
+  {
+   "lang": "ru",
+   "id": "086",
+   "kind": "single",
+   "when": "2027-02-20T11:00:00.000Z",
+   "local": "2027-02-20 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/086/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/086/caption-ru.txt",
+   "count": "Выкладывать в четверг-субботу: речь о ближайшей субботе."
+  },
+  {
+   "lang": "tr",
+   "id": "086",
+   "kind": "single",
+   "when": "2027-02-20T11:00:00.000Z",
+   "local": "2027-02-20 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/086/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/086/caption-tr.txt",
+   "count": "Выкладывать в четверг-субботу: речь о ближайшей субботе."
+  },
+  {
+   "lang": "en",
+   "id": "086",
+   "kind": "single",
+   "when": "2027-02-20T19:00:00.000Z",
+   "local": "2027-02-20 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/086/en-4x5-01.jpg"
+   ],
+   "caption": "posts/086/caption-en.txt",
+   "count": "Выкладывать в четверг-субботу: речь о ближайшей субботе."
+  },
+  {
+   "lang": "ru",
+   "id": "056",
+   "kind": "single",
+   "when": "2027-02-22T11:00:00.000Z",
+   "local": "2027-02-22 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/056/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/056/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "tr",
+   "id": "056",
+   "kind": "single",
+   "when": "2027-02-22T11:00:00.000Z",
+   "local": "2027-02-22 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/056/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/056/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "en",
+   "id": "063",
+   "kind": "single",
+   "when": "2027-02-22T19:00:00.000Z",
+   "local": "2027-02-22 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/063/en-4x5-01.jpg"
+   ],
+   "caption": "posts/063/caption-en.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "ru",
+   "id": "093",
+   "kind": "single",
+   "when": "2027-02-24T11:00:00.000Z",
+   "local": "2027-02-24 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/093/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/093/caption-ru.txt",
+   "count": "«В течение недели» считать от дня публикации."
+  },
+  {
+   "lang": "tr",
+   "id": "093",
+   "kind": "single",
+   "when": "2027-02-24T11:00:00.000Z",
+   "local": "2027-02-24 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/093/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/093/caption-tr.txt",
+   "count": "«В течение недели» считать от дня публикации."
+  },
+  {
+   "lang": "en",
+   "id": "098",
+   "kind": "single",
+   "when": "2027-02-24T19:00:00.000Z",
+   "local": "2027-02-24 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/098/en-4x5-01.jpg"
+   ],
+   "caption": "posts/098/caption-en.txt",
+   "count": "«2 недели» считать от дня публикации."
+  },
+  {
+   "lang": "ru",
+   "id": "098",
+   "kind": "single",
+   "when": "2027-02-26T11:00:00.000Z",
+   "local": "2027-02-26 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/098/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/098/caption-ru.txt",
+   "count": "«2 недели» считать от дня публикации."
+  },
+  {
+   "lang": "tr",
+   "id": "098",
+   "kind": "single",
+   "when": "2027-02-26T11:00:00.000Z",
+   "local": "2027-02-26 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/098/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/098/caption-tr.txt",
+   "count": "«2 недели» считать от дня публикации."
+  },
+  {
+   "lang": "ru",
+   "id": "063",
+   "kind": "single",
+   "when": "2027-03-02T11:00:00.000Z",
+   "local": "2027-03-02 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/063/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/063/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "tr",
+   "id": "063",
+   "kind": "single",
+   "when": "2027-03-02T11:00:00.000Z",
+   "local": "2027-03-02 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/063/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/063/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "en",
+   "id": "N42",
+   "kind": "native",
+   "when": "2027-03-02T19:00:00.000Z",
+   "local": "2027-03-02 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/N42/en-4x5-01.jpg"
+   ],
+   "caption": "posts/N42/caption-en.txt",
+   "count": "Выкладывать в понедельник или вторник: срок «до четверга»."
+  },
+  {
+   "lang": "ru",
+   "id": "N58",
+   "kind": "native",
+   "when": "2027-03-04T11:00:00.000Z",
+   "local": "2027-03-04 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/N58/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/N58/caption-ru.txt",
+   "count": "Выкладывать с 1 по 10 число: срок «до 15-го»."
+  },
+  {
+   "lang": "tr",
+   "id": "N58",
+   "kind": "native",
+   "when": "2027-03-04T11:00:00.000Z",
+   "local": "2027-03-04 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N58/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N58/caption-tr.txt",
+   "count": "Выкладывать с 1 по 10 число: срок «до 15-го»."
+  },
+  {
+   "lang": "en",
+   "id": "N58",
+   "kind": "native",
+   "when": "2027-03-04T19:00:00.000Z",
+   "local": "2027-03-04 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/N58/en-4x5-01.jpg"
+   ],
+   "caption": "posts/N58/caption-en.txt",
+   "count": "Выкладывать с 1 по 10 число: срок «до 15-го»."
+  },
+  {
+   "lang": "ru",
+   "id": "N42",
+   "kind": "native",
+   "when": "2027-03-08T11:00:00.000Z",
+   "local": "2027-03-08 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/N42/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/N42/caption-ru.txt",
+   "count": "Выкладывать в понедельник или вторник: срок «до четверга»."
+  },
+  {
+   "lang": "tr",
+   "id": "N42",
+   "kind": "native",
+   "when": "2027-03-08T11:00:00.000Z",
+   "local": "2027-03-08 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N42/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N42/caption-tr.txt",
+   "count": "Выкладывать в понедельник или вторник: срок «до четверга»."
+  },
+  {
+   "lang": "en",
+   "id": "069",
+   "kind": "single",
+   "when": "2027-03-08T19:00:00.000Z",
+   "local": "2027-03-08 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/069/en-4x5-01.jpg"
+   ],
+   "caption": "posts/069/caption-en.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "ru",
+   "id": "069",
+   "kind": "single",
+   "when": "2027-03-16T11:00:00.000Z",
+   "local": "2027-03-16 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/069/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/069/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "tr",
+   "id": "069",
+   "kind": "single",
+   "when": "2027-03-16T11:00:00.000Z",
+   "local": "2027-03-16 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/069/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/069/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "en",
+   "id": "074",
+   "kind": "single",
+   "when": "2027-03-16T18:00:00.000Z",
+   "local": "2027-03-16 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/074/en-4x5-01.jpg"
+   ],
+   "caption": "posts/074/caption-en.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "ru",
+   "id": "074",
+   "kind": "single",
+   "when": "2027-03-22T11:00:00.000Z",
+   "local": "2027-03-22 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/074/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/074/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "tr",
+   "id": "074",
+   "kind": "single",
+   "when": "2027-03-22T11:00:00.000Z",
+   "local": "2027-03-22 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/074/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/074/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "en",
+   "id": "N48",
+   "kind": "native",
+   "when": "2027-03-22T18:00:00.000Z",
+   "local": "2027-03-22 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/N48/en-4x5-01.jpg"
+   ],
+   "caption": "posts/N48/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
   }
  ]
