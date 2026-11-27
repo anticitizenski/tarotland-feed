@@ -2,7 +2,7 @@
 // Расписание постов Tarotland для автопостера: по аккаунту на язык (tr, en, ru), до трёх слотов в день (утро, день, вечер);
 // сколько постов в какой день, задаёт pattern в config.json (Макс 27.11: «2-3 поста в день for now»).
 // Каждый пост ставится в свой слот по времени суток и по строке «когда выкладывать» (дни недели, числа месяца).
-//   node poster/make-schedule.js [--start 2026-12-01] [--days 120] [--langs tr,en,ru]
+//   node poster/make-schedule.js [--start 2026-12-01] [--days 200] [--langs tr,en,ru]
 // Итог: poster/schedule.json. Уже выложенные посты (poster/posted.json) не ставятся заново,
 // поэтому файл можно пересобрать в любой день, и он продолжит с того места, где остановились.
 const fs = require('fs'), path = require('path');
@@ -11,7 +11,7 @@ const CFG = JSON.parse(fs.readFileSync(path.join(__dirname, 'config.json'), 'utf
 
 const args = Object.fromEntries(process.argv.slice(2).reduce((a, x, i, all) => (x.startsWith('--') ? a.concat([[x.slice(2), all[i + 1] && !all[i + 1].startsWith('--') ? all[i + 1] : true]]) : a), []));
 const langs = String(args.langs || Object.keys(CFG.accounts).join(',')).split(',');
-const days = Number(args.days || 120);
+const days = Number(args.days || 200);
 const today = new Date().toISOString().slice(0, 10);
 const start = args.start || CFG.start || today;
 

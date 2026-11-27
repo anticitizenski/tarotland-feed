@@ -1,5 +1,5 @@
 {
- "made": "2026-11-27T17:42:57.306Z",
+ "made": "2026-11-27T17:43:07.248Z",
  "start": "2026-11-28",
  "note": "Собрано poster/make-schedule.js. Время в UTC; местное время аккаунта в поле local.",
  "items": [
@@ -6452,6 +6452,236 @@
    ],
    "caption": "posts/N48/caption-en.txt",
    "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "ru",
+   "id": "N48",
+   "kind": "native",
+   "when": "2027-03-30T11:00:00.000Z",
+   "local": "2027-03-30 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/N48/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/N48/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "tr",
+   "id": "N48",
+   "kind": "native",
+   "when": "2027-03-30T11:00:00.000Z",
+   "local": "2027-03-30 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N48/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N48/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "en",
+   "id": "083",
+   "kind": "single",
+   "when": "2027-03-30T18:00:00.000Z",
+   "local": "2027-03-30 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/083/en-4x5-01.jpg"
+   ],
+   "caption": "posts/083/caption-en.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "ru",
+   "id": "083",
+   "kind": "single",
+   "when": "2027-04-05T11:00:00.000Z",
+   "local": "2027-04-05 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/083/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/083/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "tr",
+   "id": "083",
+   "kind": "single",
+   "when": "2027-04-05T11:00:00.000Z",
+   "local": "2027-04-05 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/083/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/083/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "en",
+   "id": "N51",
+   "kind": "native",
+   "when": "2027-04-05T18:00:00.000Z",
+   "local": "2027-04-05 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/N51/en-4x5-01.jpg"
+   ],
+   "caption": "posts/N51/caption-en.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "ru",
+   "id": "N51",
+   "kind": "native",
+   "when": "2027-04-13T11:00:00.000Z",
+   "local": "2027-04-13 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/N51/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/N51/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "tr",
+   "id": "N51",
+   "kind": "native",
+   "when": "2027-04-13T11:00:00.000Z",
+   "local": "2027-04-13 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N51/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N51/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "en",
+   "id": "C08",
+   "kind": "carousel",
+   "when": "2027-04-13T18:00:00.000Z",
+   "local": "2027-04-13 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/C08/en-4x5-01.jpg",
+    "posts/C08/en-4x5-02.jpg",
+    "posts/C08/en-4x5-03.jpg",
+    "posts/C08/en-4x5-04.jpg"
+   ],
+   "caption": "posts/C08/caption-en.txt",
+   "count": "«На этой неделе» и «в этом месяце»: выкладывать в начале недели и в первой половине месяца."
+  },
+  {
+   "lang": "ru",
+   "id": "088",
+   "kind": "single",
+   "when": "2027-04-19T11:00:00.000Z",
+   "local": "2027-04-19 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/088/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/088/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "tr",
+   "id": "088",
+   "kind": "single",
+   "when": "2027-04-19T11:00:00.000Z",
+   "local": "2027-04-19 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/088/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/088/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "en",
+   "id": "088",
+   "kind": "single",
+   "when": "2027-04-19T18:00:00.000Z",
+   "local": "2027-04-19 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/088/en-4x5-01.jpg"
+   ],
+   "caption": "posts/088/caption-en.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "ru",
+   "id": "N57",
+   "kind": "native",
+   "when": "2027-04-27T11:00:00.000Z",
+   "local": "2027-04-27 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/N57/ru-4x5-01.jpg"
+   ],
+   "caption": "posts/N57/caption-ru.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "tr",
+   "id": "N57",
+   "kind": "native",
+   "when": "2027-04-27T11:00:00.000Z",
+   "local": "2027-04-27 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/N57/tr-4x5-01.jpg"
+   ],
+   "caption": "posts/N57/caption-tr.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "en",
+   "id": "N57",
+   "kind": "native",
+   "when": "2027-04-27T18:00:00.000Z",
+   "local": "2027-04-27 14:00 America/New_York",
+   "slot": "d",
+   "images": [
+    "posts/N57/en-4x5-01.jpg"
+   ],
+   "caption": "posts/N57/caption-en.txt",
+   "count": "«На этой неделе»: выкладывать в начале недели."
+  },
+  {
+   "lang": "ru",
+   "id": "C08",
+   "kind": "carousel",
+   "when": "2027-05-03T11:00:00.000Z",
+   "local": "2027-05-03 14:00 Europe/Moscow",
+   "slot": "d",
+   "images": [
+    "posts/C08/ru-4x5-01.jpg",
+    "posts/C08/ru-4x5-02.jpg",
+    "posts/C08/ru-4x5-03.jpg",
+    "posts/C08/ru-4x5-04.jpg"
+   ],
+   "caption": "posts/C08/caption-ru.txt",
+   "count": "«На этой неделе» и «в этом месяце»: выкладывать в начале недели и в первой половине месяца."
+  },
+  {
+   "lang": "tr",
+   "id": "C08",
+   "kind": "carousel",
+   "when": "2027-05-03T11:00:00.000Z",
+   "local": "2027-05-03 14:00 Europe/Istanbul",
+   "slot": "d",
+   "images": [
+    "posts/C08/tr-4x5-01.jpg",
+    "posts/C08/tr-4x5-02.jpg",
+    "posts/C08/tr-4x5-03.jpg",
+    "posts/C08/tr-4x5-04.jpg"
+   ],
+   "caption": "posts/C08/caption-tr.txt",
+   "count": "«На этой неделе» и «в этом месяце»: выкладывать в начале недели и в первой половине месяца."
   }
  ]
 }
