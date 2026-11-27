@@ -39,7 +39,9 @@ const WD = [
   [/субботу или воскресенье/, [6, 0]],
 ];
 function rules(post) {
-  const s = post.count || '', r = { slots: [post.time] };
+  // слот по времени суток из строки «когда выкладывать»; если там о времени ничего нет, пост может встать в любой слот,
+  // но свой (по виду: утро светлое, день цветной, вечер тёмный) предпочтительнее
+  const s = post.count || '', r = { slots: ['m', 'd', 'e'], own: post.time };
   for (const [re, set] of WD) if (re.test(s)) { r.weekdays = set; break; }
   if (/с 1 по 10/.test(s)) r.mdays = [1, 10];
   else if (/первых числах/.test(s)) r.mdays = [1, 7];
@@ -51,6 +53,8 @@ function rules(post) {
   else if (/[Вв]ыкладывать утром|утром в понедельник/.test(s)) r.slots = ['m'];
   return r;
 }
+// насколько свободен пост: доля дней недели и чисел месяца, в которые его можно ставить, и число слотов
+const freedom = (r) => (r.weekdays ? r.weekdays.length / 7 : 1) * (r.mdays ? (r.mdays[1] - r.mdays[0] + 1) / 31 : 1) * (r.slots.length / 3);
 const fits = (r, date, slot) => {
   const wd = new Date(date + 'T00:00:00Z').getUTCDay(), md = Number(date.slice(8));
   return r.slots.includes(slot) && (!r.weekdays || r.weekdays.includes(wd)) && (!r.mdays || (md >= r.mdays[0] && md <= r.mdays[1]));
@@ -76,7 +80,9 @@ for (const lang of langs) {
     const pattern = acc.pattern || CFG.pattern || [['m', 'd', 'e']], todays = pattern[d % pattern.length];
     for (const slot of ['m', 'd', 'e']) {
       if (!acc.slots[slot] || !todays.includes(slot)) continue;
-      const i = queue.findIndex((p) => fits(rules(p), date, slot));
+      // из подходящих берём пост с самыми узкими условиями, при равенстве тот, что раньше в очереди
+      let i = -1, best = Infinity;
+      queue.forEach((p, k) => { const r = rules(p); if (!fits(r, date, slot)) return; const f = freedom(r) + (slot === r.own ? 0 : 2.5); if (f < best) { best = f; i = k; } });
       if (i < 0) continue;
       const p = queue.splice(i, 1)[0];
       const t = acc.slots[slot], when = localToUtc(date, t, acc.tz);
