@@ -7,7 +7,12 @@ on:
   schedule:
     - cron: '*/15 * * * *'
     - cron: '0 6 * * 1'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      check:
+        description: 'Только проверить доступы, ничего не выкладывать'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: { group: post, cancel-in-progress: false }
@@ -35,7 +40,7 @@ jobs:
           IG_ID_TR: ${{ secrets.IG_ID_TR }}
           IG_ID_EN: ${{ secrets.IG_ID_EN }}
           IG_ID_RU: ${{ secrets.IG_ID_RU }}
-        run: node poster/post.js
+        run: node poster/post.js ${{ inputs.check && '--check' || '' }}
       - name: Сохранить отметки о выложенном
         if: always()
         run: |
