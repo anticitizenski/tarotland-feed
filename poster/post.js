@@ -66,7 +66,7 @@ async function publish(item, me, tok) {
 
 // какой аккаунт Instagram стоит за токеном
 async function account(lang, tok) {
-  const fixed = process.env['IG_ID_' + lang.toUpperCase()];
+  const fixed = process.env['IG_ID_' + lang.toUpperCase()] || (CFG.accounts[lang] && CFG.accounts[lang].igId); // номер аккаунта не секрет: он виден в кабинете Meta
   if (!/^EA/.test(tok)) { const me = await ig('GET', '/me', { fields: 'user_id,username' }, tok); return { id: fixed || me.user_id || me.id, name: me.username }; }
   if (fixed) { const a = await ig('GET', '/' + fixed, { fields: 'username' }, tok); return { id: fixed, name: a.username }; }
   const pages = (await ig('GET', '/me/accounts', { fields: 'instagram_business_account{id,username}' }, tok)).data || [];
